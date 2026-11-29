@@ -1,0 +1,70 @@
+{
+  "version": "CORE-EXAMPLE-60-25-15-v1",
+  "status": "APPROVED_TARGETS_ACCOUNT_PENDING",
+  "allocation_permission": "CONDITIONAL_ADVICE_ONLY",
+  "legacy_targets_authoritative": false,
+  "block_weights_pct": {
+    "BASE": 60,
+    "THEMATIC": 25,
+    "MANAGED_FUTURES": 15
+  },
+  "confirmed_instrument_weights_pct": {
+    "IVV": 18,
+    "VEA": 12,
+    "VTV": 10,
+    "GLDM": 8,
+    "SGOV": 7,
+    "VGIT": 5,
+    "ETN": 4,
+    "HUBB": 3,
+    "WMB": 3,
+    "BWXT": 2,
+    "AVGO": 4,
+    "TSM": 1,
+    "ISRG": 2,
+    "XLV": 3,
+    "CIBR": 3,
+    "DBMF": 8,
+    "KMLM": 7
+  },
+  "thematic_instrument_weights_pct": {
+    "ETN": 4,
+    "HUBB": 3,
+    "WMB": 3,
+    "BWXT": 2,
+    "AVGO": 4,
+    "TSM": 1,
+    "ISRG": 2,
+    "XLV": 3,
+    "CIBR": 3
+  },
+  "unassigned_thematic_weight_pct": 0,
+  "observed_tickers_from_user_photos": [
+    "IVV",
+    "VEA",
+    "VTV",
+    "GLDM",
+    "SGOV",
+    "VGIT",
+    "ETN",
+    "HUBB",
+    "WMB",
+    "BWXT",
+    "AVGO",
+    "TSM",
+    "ISRG",
+    "XLV",
+    "CIBR",
+    "DBMF",
+    "KMLM"
+  ],
+  "exposure_proxies": {},
+  "legacy_observation_only": [],
+  "context_change_kind": "VERIFIED_TARGET_RECOVERY_NO_FINANCIAL_RULE_CHANGE",
+  "source_provenance": {
+    "source_kind": "PUBLIC_EDUCATIONAL_STRATEGY_EXAMPLE"
+  },
+  "holdings_unchanged": true,
+  "real_orders_enabled": false,
+  "account_boundary": "Educational targets only. Synthetic positions are not user or broker holdings."
+}

@@ -1,0 +1,55 @@
+{
+  "KRMN": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:46:00+00:00",
+    "observations": [
+      {"kind": "committed_liquidity", "as_of": "2026-06-30", "value_usd": 150000000, "note": "Undrawn revolver; covenant compliance reported at the balance-sheet date. This is not proof of current October liquidity.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000024/krmn-20260630.htm"},
+      {"kind": "working_capital_distortion", "as_of": "2026-06-30", "note": "H1 operating cash outflow was affected by contract assets and receivables; a single Q2 negative FCF observation cannot establish permanent annual burn.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000024/krmn-20260630.htm"},
+      {"kind": "acquisition_distortion", "as_of": "2026-06-30", "note": "Seemann contributed revenue in 2026 and the purchase used incremental term borrowing; reported growth is not wholly organic.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000024/krmn-20260630.htm"},
+      {"kind": "organic_growth", "as_of": "2026-06-30", "value_pct": 24.4, "note": "Company-reported Q2 organic revenue growth, not an independently rebuilt pro-forma bridge.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000018/krmn-ex99_1.htm"},
+      {"kind": "post_period_capital_event", "as_of": "2026-08-26", "value_usd": 100000000, "note": "Sixth credit amendment added $100M to term loans to fund Walker; Walker acquisition completed August 28. June 30 debt and liquidity are not current post-transaction balances.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526374378/d10296d8k.htm"},
+      {"kind": "classification_conflict", "as_of": "2026-06-30", "expected_business": "Space and defense manufacturing", "note": "The issuer describes itself as Karman Space and Defense, conflicting with the frozen AI productivity sector label.", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000024/krmn-20260630.htm"}
+    ]
+  },
+  "CECO": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:32:00+00:00",
+    "observations": [
+      {"kind": "committed_liquidity", "as_of": "2026-06-30", "value_usd": 220500000, "note": "Unused credit availability after borrowing limits at June 30; not a current October balance.", "source": "https://www.sec.gov/Archives/edgar/data/3197/000119312526342536/ceco-20260630.htm"},
+      {"kind": "acquisition_distortion", "as_of": "2026-06-30", "note": "Thermon financing and integration affect reported growth, debt and cash flows; the organic bridge remains essential.", "source": "https://www.sec.gov/Archives/edgar/data/3197/000119312526342536/ceco-20260630.htm"},
+      {"kind": "working_capital_distortion", "as_of": "2026-06-30", "note": "Reported cash generation and company-adjusted FCF differ materially; adjusted FCF is not unrestricted cash.", "source": "https://investors.cecoenviro.com/news-releases/news-release-details/ceco-environmental-reports-second-quarter-2026-results"}
+    ]
+  },
+  "BWXT": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:32:00+00:00",
+    "observations": [
+      {"kind": "backlog_quality", "as_of": "2026-06-30", "value_usd": 8398100000, "note": "Backlog includes $2.2564B unfunded US government work; about 55% expected as revenue by end-2027, subject to appropriation and cancellation risk. The 10-Q/A adds omitted iXBRL only.", "source": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000044/bwxt-20260630.htm"},
+      {"kind": "committed_liquidity", "as_of": "2026-06-30", "value_usd": 1248600000, "note": "Approximate available amount on the senior secured revolving facility at June 30, not current cash.", "source": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000044/bwxt-20260630.htm"},
+      {"kind": "acquisition_distortion", "as_of": "2026-06-30", "note": "Government Operations Q2 revenue grew 2.1%; Commercial Operations grew 71.7%, with $68.3M of its $126.4M YoY increase attributed to the Kinectrics acquisition. Segment durability needs an organic bridge.", "source": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000044/bwxt-20260630.htm"}
+    ]
+  },
+  "DIOD": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:46:00+00:00",
+    "observations": [
+      {"kind": "post_period_capital_event", "as_of": "2026-08-18", "value_usd": 375000000, "note": "Convertible notes issued after the June balance sheet. A verified post-acquisition consolidated balance sheet is not in the frozen EBD pack.", "source": "https://www.sec.gov/Archives/edgar/data/29002/000119312526355410/diod-20260812.htm"},
+      {"kind": "acquisition_distortion", "as_of": "2026-08-27", "note": "ElevATE acquisition closed August 27; pre-close Q2 semiconductor recovery must not be relabeled as acquired organic acceleration. Post-close consolidated balance remains unverified.", "source": "https://www.sec.gov/Archives/edgar/data/29002/000119312526371294/diod-20260827.htm"},
+      {"kind": "classification_conflict", "as_of": "2026-06-30", "expected_business": "Semiconductors", "note": "The issuer's SEC classification is Semiconductors & Related Devices, conflicting with the frozen energy/nuclear sector label.", "source": "https://www.sec.gov/Archives/edgar/data/29002/000119312526335450/diod-20260630.htm"}
+    ]
+  },
+  "UEC": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:32:00+00:00",
+    "observations": [
+      {"kind": "classification_conflict", "as_of": "2026-07-31", "expected_business": "Uranium mining", "note": "The issuer's 2026 10-K identifies uranium mining operations, conflicting with the frozen cybersecurity sector label.", "source": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926031414/uec20260731_10k.htm"}
+    ]
+  },
+  "S": {
+    "retrieved_on": "2026-10-12",
+    "comparison_not_before": "2026-10-12T15:37:00+00:00",
+    "observations": [
+      {"kind": "negative_control", "as_of": "2026-07-31", "note": "Revenue growth roughly stable near 21%, ARR growth slowed from 23% to 22%, and standalone Q2 FCF was negative. This does not confirm a fresh acceleration.", "source": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000052/sentineloneq227exhibit991.htm"}
+    ]
+  }
+}

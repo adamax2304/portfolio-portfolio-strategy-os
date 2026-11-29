@@ -1,0 +1,19 @@
+{
+  "version": "EDUCATIONAL-FIRST-MONTH-v1",
+  "dataset": "SYNTHETIC_EDUCATIONAL_EXAMPLE",
+  "month_index": 1,
+  "initial_capital_usd": 1000,
+  "monthly_contribution_usd": 500,
+  "starting_cash_usd": 0,
+  "initial_allocation": "ASSUMED_ALREADY_INVESTED_AT_TARGET_WEIGHTS",
+  "reference_price_basis": "FICTIONAL_ROUND_PRICES_NOT_MARKET_QUOTES",
+  "reference_prices_usd": {
+    "IVV": 600, "VEA": 50, "VTV": 150, "GLDM": 50, "SGOV": 100,
+    "VGIT": 60, "ETN": 300, "HUBB": 400, "WMB": 50, "BWXT": 100,
+    "AVGO": 200, "TSM": 200, "ISRG": 400, "XLV": 150, "CIBR": 60,
+    "DBMF": 30, "KMLM": 30
+  },
+  "real_orders_enabled": false,
+  "broker_account_verified": false,
+  "instruction": "Illustrative initial units only. Never import these quantities as a real brokerage account. The monthly contribution is a planning assumption, not a verified deposit."
+}

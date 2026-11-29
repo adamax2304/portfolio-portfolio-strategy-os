@@ -1,0 +1,44 @@
+{
+  "release": "PORTFOLIO-EDUCATIONAL-2026.11.29",
+  "created_at_utc": "2026-11-29T16:41:55.372765+00:00",
+  "python": "3.12.10",
+  "core_policy": "CORE-ACCUMULATION-v1.2.0",
+  "current_targets": 17,
+  "weight_sum_pct": 100,
+  "initial_capital_usd": 1000,
+  "monthly_planning_contribution_usd": 500,
+  "initial_positions": "SYNTHETIC_ASSUMED_ALLOCATION_NOT_USER_OR_BROKER_HOLDINGS",
+  "offline_first_month_demo": "PASS",
+  "offline_component_demo": "PASS",
+  "full_regression": {
+    "tests": 2961,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "operational_test_preset": "EXPLICIT_FROZEN_TEST_FIXTURE_NOT_RELEASE_STARTUP",
+  "exact_known_secret_scan": {
+    "status": "PASS",
+    "values_checked": 18
+  },
+  "gitleaks": {
+    "version": "8.30.1",
+    "payload_findings": 0
+  },
+  "working_source_unchanged": true,
+  "source_files_hash_compared": 416,
+  "personal_research_history_included": false,
+  "runtime_database_included": false,
+  "original_holdings_or_transactions_included": false,
+  "telegram_identity_included": false,
+  "new_owner_ai_budget_usd": 0,
+  "paper_pilot_transferred": false,
+  "broker_order_route": "NONE",
+  "paid_provider_calls_during_release_tests": 0,
+  "live_integration_or_profitability_certification": false,
+  "release_only_repairs": [
+    "Disabled automatic Opportunity discovery now initializes the optional web-evidence bundle before final assembly",
+    "Public diagnostic inputs relocated to test fixtures; no personal research outcomes transferred",
+    "Added consumed first-month defaults, offline example and safe non-overwriting initializer"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "version": "CORE-CONTEXT-60-25-15-v1",
+  "status": "PENDING_THEMATIC_RECONCILIATION",
+  "allocation_permission": "RESEARCH_ONLY",
+  "legacy_targets_authoritative": false,
+  "block_weights_pct": {
+    "BASE": 60,
+    "THEMATIC": 25,
+    "MANAGED_FUTURES": 15
+  },
+  "confirmed_instrument_weights_pct": {
+    "IVV": 18,
+    "VEA": 12,
+    "VTV": 10,
+    "GLDM": 8,
+    "SGOV": 7,
+    "VGIT": 5,
+    "DBMF": 8,
+    "KMLM": 7
+  },
+  "unassigned_thematic_weight_pct": 25,
+  "thematic_instrument_weights_pct": null,
+  "observed_tickers_from_user_photos": [
+    "IVV",
+    "VEA",
+    "VTV",
+    "GLD",
+    "XLV",
+    "VGIT",
+    "XAR",
+    "ISRG",
+    "ETN",
+    "AVGO",
+    "DBMF",
+    "CIBR",
+    "HUBB",
+    "WMB",
+    "GLDM",
+    "BWXT",
+    "SGOV",
+    "KMLM",
+    "TSM"
+  ],
+  "observations_are_not_complete_target_universe": true,
+  "gold_exposure_note": "GLD is separately held gold exposure; do not assign 8% to GLD and another 8% to GLDM or infer a sale.",
+  "account_state": {
+    "broker_cash_verified": false,
+    "quantities_reconciled_from_photos": false
+  },
+  "source": {
+    "chat_title": "\u041f\u043e\u0438\u0441\u043a \u0444\u0438\u043d\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u043f\u043e\u0440\u0442\u0444\u0435\u043b\u044f",
+    "chat_id": "6b07594b-c4e0-83eb-babd-364dea47b251",
+    "user_confirmation": "Current thread: let all CORE agents know this context",
+    "date": "2026-11-26"
+  },
+  "missing_facts": [
+    "Exact approved instrument weights inside the 25% thematic block",
+    "Full reconciliation of latest quantities and account cash"
+  ],
+  "instruction": "Use confirmed weights only as a partial strategy context, not a complete executable allocation. Do not infer the thematic targets from current market values. Existing 22-target configuration is retained for compatibility/history, not current purchase authority.",
+  "source_provenance": {
+    "source_kind": "SANITIZED_PORTFOLIO_EXAMPLE",
+    "weights_total_pct": 75
+  },
+  "account_boundary": "Target configuration only; no account holdings, balances or execution authority."
+}

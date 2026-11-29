@@ -1,0 +1,9 @@
+[project]
+name = "portfolio-strategy-os"
+version = "0.1.0"
+description = "Local advisory OS for a long-term infrastructure portfolio + speculative sleeve (no auto-trading)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

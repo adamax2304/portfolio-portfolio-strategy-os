@@ -1,0 +1,44 @@
+{
+  "BWXT": {
+    "retrieved_not_before": "2026-10-12T20:30:00+00:00",
+    "observations": [
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "FY2026", "low": 3800000000, "high": 3800000000, "basis": "APPROXIMATE", "published_at": "2026-08-03", "source": "https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-reports-second-quarter-2026-results"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "adjusted_ebitda", "period": "FY2026", "low": 662000000, "high": 672000000, "basis": "NON_GAAP", "published_at": "2026-08-03", "source": "https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-reports-second-quarter-2026-results"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "free_cash_flow", "period": "FY2026", "low": 345000000, "high": 360000000, "basis": "COMPANY_NON_GAAP", "published_at": "2026-08-03", "source": "https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-reports-second-quarter-2026-results"},
+      {"kind": "POST_BALANCE_EVENT", "event": "PCG_ACQUISITION_CLOSED", "event_date": "2026-07-01", "published_at": "2026-08-03", "source": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000044/bwxt-20260630.htm", "note": "PCG closed after the June 30 balance sheet; the current post-deal net debt is not verified."}
+    ]
+  },
+  "DIOD": {
+    "retrieved_not_before": "2026-10-12T20:30:00+00:00",
+    "observations": [
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "Q3_2026", "low": 494700000, "high": 525300000, "basis": "510M_PLUS_MINUS_3_PERCENT", "published_at": "2026-08-05", "source": "https://investor.diodes.com/node/24776"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "gross_margin", "period": "Q3_2026", "low": 34, "high": 36, "basis": "GAAP_PERCENT", "published_at": "2026-08-05", "source": "https://investor.diodes.com/node/24776"},
+      {"kind": "POST_BALANCE_EVENT", "event": "CONVERTIBLE_NOTES_ISSUED", "event_date": "2026-08-18", "amount_usd": 375000000, "published_at": "2026-08-18", "source": "https://www.sec.gov/Archives/edgar/data/29002/000119312526355410/diod-20260812.htm", "note": "Nominal principal, not current net debt or fully diluted share count."},
+      {"kind": "POST_BALANCE_EVENT", "event": "ELEVATE_ACQUISITION_CLOSED", "event_date": "2026-08-27", "amount_usd": 250000000, "published_at": "2026-08-27", "source": "https://www.sec.gov/Archives/edgar/data/29002/000119312526371294/diod-20260827.htm", "note": "Announced cash purchase price; post-close consolidated cash and debt are not verified."}
+    ]
+  },
+  "KRMN": {
+    "retrieved_not_before": "2026-10-12T20:30:00+00:00",
+    "observations": [
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "FY2026", "low": 730000000, "high": 745000000, "basis": "COMPANY_OUTLOOK_EXCLUDES_FUTURE_ACQUISITIONS", "published_at": "2026-08-06", "source": "https://investors.karman-sd.com/News--Events/press-releases/news-details/2026/Karman-Space--Defense-Reports-Second-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "adjusted_ebitda", "period": "FY2026", "low": 215000000, "high": 222500000, "basis": "NON_GAAP_EXCLUDES_FUTURE_ACQUISITIONS", "published_at": "2026-08-06", "source": "https://investors.karman-sd.com/News--Events/press-releases/news-details/2026/Karman-Space--Defense-Reports-Second-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx"},
+      {"kind": "POST_BALANCE_EVENT", "event": "WALKER_TERM_LOAN_INCREASE", "event_date": "2026-08-26", "amount_usd": 100000000, "published_at": "2026-08-28", "source": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526374378/d10296d8k.htm", "note": "Additional term borrowing to fund Walker; current post-close net debt is not verified."}
+    ]
+  },
+  "CECO": {
+    "retrieved_not_before": "2026-10-12T20:30:00+00:00",
+    "observations": [
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "FY2026", "low": 1300000000, "high": 1375000000, "basis": "COMPANY_OUTLOOK_INCLUDES_THERMON", "published_at": "2026-08-10", "source": "https://investors.cecoenviro.com/news-releases/news-release-details/ceco-environmental-reports-second-quarter-2026-results"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "adjusted_ebitda", "period": "FY2026", "low": 200000000, "high": 225000000, "basis": "NON_GAAP_INCLUDES_THERMON", "published_at": "2026-08-10", "source": "https://investors.cecoenviro.com/news-releases/news-release-details/ceco-environmental-reports-second-quarter-2026-results"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "fcf_conversion", "period": "FY2026", "low": 55, "high": null, "basis": "PERCENT_OF_ADJUSTED_EBITDA_NOT_REPORTED_CASH", "published_at": "2026-08-10", "source": "https://investors.cecoenviro.com/news-releases/news-release-details/ceco-environmental-reports-second-quarter-2026-results"}
+    ]
+  },
+  "S": {
+    "retrieved_not_before": "2026-10-12T20:30:00+00:00",
+    "observations": [
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "FY2027", "low": 1202000000, "high": 1207000000, "basis": "COMPANY_OUTLOOK", "published_at": "2026-08-27", "source": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "non_gaap_operating_income", "period": "FY2027", "low": 124000000, "high": 128000000, "basis": "NON_GAAP", "published_at": "2026-08-27", "source": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "diluted_shares", "period": "FY2027", "low": 361000000, "high": 361000000, "basis": "WEIGHTED_AVERAGE_GUIDANCE_NOT_CURRENT_SHARES", "published_at": "2026-08-27", "source": "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"}
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+# Portfolio Strategy OS — dependencies
+# Phase 0 / MVP: prices + portfolio math + Telegram + scheduler
+
+pyyaml>=6.0
+pandas>=2.1
+numpy>=1.26
+requests>=2.31
+yfinance>=0.2.50
+python-telegram-bot>=21.6
+APScheduler>=3.10
+exchange_calendars>=4.5,<5
+python-dotenv>=1.0
+openai>=1.68,<3
+pydantic>=2.6,<3
+
+# Phase 2: news + direct SEC 13F/Form4 + LLM
+anthropic>=0.69          # Sonnet 5 structured-output integration (§14)
+lxml>=5.0                # robust SEC filing HTML/XML parsing
+pypdf>=5.0,<7            # bounded text extraction from official IR presentations
+
+# Macro watch: Telegram MTProto userbot (WalterBloomberg/zerohedge/disclosetv),
+# feeds macro_kill_switch review — NOT the python-telegram-bot Bot API above.
+telethon>=1.36,<2
+
+# Public narrative velocity uses stored news/media and needs no social API SDK.
+
+# Watchdog/supervisor (services/watchdog.py): process-list inspection to
+# detect/restart the 3 long-running background services (bot/schedule/
+# telegram-listen) — see scripts/register_watchdog_task.ps1.
+psutil>=5.9
+
+# dev / tests
+pytest>=8.0

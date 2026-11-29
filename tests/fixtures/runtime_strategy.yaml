@@ -1,0 +1,3240 @@
+portfolio_name: ISOLATED_OPERATIONAL_REGRESSION_PRESET_NOT_LIVE_CONFIG
+core_ig_qs:
+  strategy_id: IG_QS_V1_4
+  state: ACTIVE_PILOT
+  shadow_time: '16:45'
+  intraday_check_time: '11:00'
+  daily_agent_research: true
+  daily_agent_research_slots: 6
+  research_watch_telegram: true
+  daily_accumulation_status_telegram: true
+  position_snapshot_complete: true
+  monthly_contribution_usd: 250
+  monthly_plan_notification: false
+  monthly_reserve_fallback: CASH
+  max_single_equity_tranche_usd: 60
+  minimum_manual_review_usd: 10
+  forward_contribution_months: 3
+  opportunistic_min_score: 85
+  opportunistic_min_confidence: 80
+  opportunistic_target_multiple: 1.25
+  near_52w_high_pct: 3
+  base_dca_min_drawdown_pct: 3
+  base_dca_min_confidence: 75
+  base_dca_max_tranche_usd: 40
+  company_dca_min_drawdown_pct: 15
+  company_dca_min_confidence: 75
+  company_dca_max_tranche_usd: 40
+  legacy_model: DEPRECATED_FOR_NEW_BUYS
+  automatic_trades: false
+  targets:
+    RSST:
+      target: 10
+      band:
+      - 7
+      - 14
+      role: US equity plus managed-futures overlay
+    VEA:
+      target: 8
+      band:
+      - 5
+      - 11
+      role: Developed ex-US
+    IVV:
+      target: 6
+      band:
+      - 4
+      - 10
+      role: Broad US market
+    VTV:
+      target: 8
+      band:
+      - 5
+      - 11
+      role: US value
+    GEV:
+      target: 6
+      band:
+      - 3
+      - 7.5
+      role: Power and electrification
+    ETN:
+      target: 5
+      band:
+      - 3
+      - 6.5
+      role: Electrical infrastructure
+    PWR:
+      target: 1
+      band:
+      - 0
+      - 2
+      role: Grid construction
+    AVGO:
+      target: 6
+      band:
+      - 3
+      - 8
+      role: AI silicon and networking
+    TSM:
+      target: 6
+      band:
+      - 3
+      - 7.5
+      role: Semiconductor manufacturing
+    ANET:
+      target: 2
+      band:
+      - 0
+      - 3
+      role: Data-center networking
+    MU:
+      target: 1
+      band:
+      - 0
+      - 2
+      role: Memory cycle
+    BWXT:
+      target: 4
+      band:
+      - 2
+      - 5
+      role: Nuclear and defense
+    WMB:
+      target: 3
+      band:
+      - 1
+      - 4
+      role: Natural-gas infrastructure
+    KKR:
+      target: 4
+      band:
+      - 2
+      - 5
+      role: Private-markets economics
+    ISRG:
+      target: 4
+      band:
+      - 2
+      - 5
+      role: Surgical robotics
+    EQIX:
+      target: 3
+      band:
+      - 1
+      - 4
+      role: Data centers and interconnection
+    XLV:
+      target: 3
+      band:
+      - 2
+      - 5
+      role: Diversified healthcare
+    CIBR:
+      target: 5
+      band:
+      - 3
+      - 7
+      role: Cybersecurity
+    XAR:
+      target: 2
+      band:
+      - 1
+      - 3
+      role: Aerospace and defense
+    GLDM:
+      target: 6
+      band:
+      - 4
+      - 10
+      role: Gold hedge
+    SGOV:
+      target: 4
+      band:
+      - 2
+      - 15
+      role: Liquidity reserve
+    DBMF:
+      target: 3
+      band:
+      - 2
+      - 6
+      role: Managed futures
+  ranking_weights:
+    thesis: 25
+    forward_return: 25
+    valuation: 20
+    revisions: 15
+    diversification: 10
+    implementation: 5
+  factor_caps:
+    ai_compute_semiconductors: 25
+    physical_ai_power: 25
+    healthcare: 15
+    defense: 12
+    taiwan: 10
+    managed_futures: 20
+  max_price_age_hours: 96
+  max_research_age_days: 120
+  intelligence:
+    enabled: true
+    policy_version: CORE-INTELLIGENCE-v1.0
+    assessment_reasoning_effort: low
+    minimum_confidence: 75
+    strategic_review_days: 270
+    valuation_max_age_days: 120
+    alert_cooldown_hours: 48
+    accumulation_policy_version: CORE-ACCUMULATION-v1.2.0
+    cash_flow_rebalancing:
+      enabled: true
+      max_priority_points: 15
+    no_chase:
+      enabled: true
+      minimum_extension_pct: 8
+      minimum_atr_units: 3
+      minimum_rsi: 75
+    regular_accumulation_enabled: true
+    regular_tranche_usd: 20
+    regular_min_return_pct: 6
+    sector_overweight_pp:
+      OPPORTUNITY: 3
+      HIGH_CONVICTION_DISLOCATION: 5
+      EXCEPTIONAL: 10
+    weekly_summary_time: '16:55'
+target_allocations:
+  healthcare_medtech_pharma: 18
+  energy_nuclear_grid_datacenters: 16
+  defense_aerospace: 12
+  ai_semiconductors: 4
+  cybersecurity: 10
+  critical_minerals_copper_uranium: 7.5
+  robotics_physical_automation: 4
+  emerging_markets: 10
+  financials_banks: 0
+  broad_index: 0
+  cash_gold_reserve: 6
+  ai_productivity_tier_c: 10
+  technology_users_outside_software: 2.5
+issuer_taxonomy:
+  version: '1.3'
+  approved_themes:
+  - semiconductors
+  - memory_storage
+  - ai_datacenter_compute
+  - ai_datacenter_infrastructure
+  - power_grid_infrastructure
+  - cybersecurity
+  - defense_aerospace
+  - life_science_tools
+  - healthcare
+  - financials
+  - professional_information_analytics
+  - enterprise_workflow_software
+  - enterprise_application_software
+  - engineering_simulation_virtual_twins
+  - technology_consulting_services
+  - insurance_underwriting_claims
+  - online_marketplace
+  - online_travel_marketplace
+  - diversified_fund
+  - energy_infrastructure
+  - broad_infrastructure
+  - nuclear_uranium_fuel_cycle
+  - solar_generation_value_chain
+  - critical_materials
+  - robotics_industrial_ai
+  - emerging_markets
+  - broad_index
+  - cash_gold
+  - ai_productivity
+  - technology_enabled_operations
+  - advanced_air_mobility
+  - solar_energy_equipment
+  - environmental_industrial
+  - specialty_chemicals_adhesives
+  - digital_brokerage
+  - capital_markets
+  approved_economic_clusters:
+  - AI_CAPEX_TIER_A_DIRECT
+  - AI_CAPEX_TIER_B_INFRASTRUCTURE
+  - AI_SECURITY_BENEFICIARY
+  - AI_PRODUCTIVITY_TIER_C
+  - NON_AI_OTHER
+  fund_classifications:
+    GRID:
+      sector: energy_nuclear_grid_datacenters
+      industry: Smart Grid Infrastructure Fund
+      primary_theme: power_grid_infrastructure
+      secondary_themes:
+      - energy_infrastructure
+      economic_clusters:
+      - AI_CAPEX_TIER_B_INFRASTRUCTURE
+      confidence: HIGH
+      source_url: https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=GRID
+    ZAP:
+      sector: energy_nuclear_grid_datacenters
+      industry: Electrification Infrastructure Fund
+      primary_theme: energy_infrastructure
+      secondary_themes:
+      - power_grid_infrastructure
+      economic_clusters:
+      - AI_CAPEX_TIER_B_INFRASTRUCTURE
+      confidence: HIGH
+      source_url: https://www.globalxetfs.com/funds/zap
+    URA:
+      sector: energy_nuclear_grid_datacenters
+      industry: Uranium and Nuclear Fuel-Cycle Fund
+      primary_theme: nuclear_uranium_fuel_cycle
+      secondary_themes:
+      - energy_infrastructure
+      economic_clusters:
+      - NON_AI_OTHER
+      confidence: HIGH
+      source_url: https://www.globalxetfs.com/funds/URA
+    TAN:
+      sector: energy_nuclear_grid_datacenters
+      industry: Solar Generation Value-Chain Fund
+      primary_theme: solar_generation_value_chain
+      secondary_themes:
+      - energy_infrastructure
+      economic_clusters:
+      - NON_AI_OTHER
+      confidence: HIGH
+      source_url: https://www.invesco.com/us-rest/contentdetail?contentId=025d7c23dbd92610VgnVCM1000006e36b50aRCRD
+    PAVE:
+      sector: energy_nuclear_grid_datacenters
+      industry: Broad U.S. Infrastructure Fund
+      primary_theme: broad_infrastructure
+      secondary_themes:
+      - power_grid_infrastructure
+      - critical_materials
+      economic_clusters:
+      - NON_AI_OTHER
+      confidence: HIGH
+      source_url: https://www.globalxetfs.com/funds/pave
+core_strategy:
+  version: '3.3'
+  philosophy: 'Concentrated structural-theme CORE: healthcare, ETF-first electricity
+    infrastructure, defense, cybersecurity, emerging markets, critical materials,
+    and evidence-backed users of cheap AI compute.'
+  migration:
+    migrated_at: '2026-09-20T00:00:00+03:00'
+    reason: 'Energy internal ETF construction: grid, electrification, nuclear fuel-cycle
+      and solar value chain; no target-weight or automatic-trade change'
+    previous_version: '3.2'
+    old_targets:
+      healthcare_medtech_pharma: 18
+      energy_nuclear_grid_datacenters: 16
+      defense_aerospace: 12
+      ai_semiconductors: 4
+      cybersecurity: 10
+      critical_minerals_copper_uranium: 7.5
+      robotics_physical_automation: 4
+      emerging_markets: 10
+      financials_banks: 0
+      broad_index: 0
+      cash_gold_reserve: 6
+      ai_productivity_tier_c: 10
+      technology_users_outside_software: 2.5
+    new_targets:
+      healthcare_medtech_pharma: 18
+      energy_nuclear_grid_datacenters: 16
+      defense_aerospace: 12
+      ai_semiconductors: 4
+      cybersecurity: 10
+      critical_minerals_copper_uranium: 7.5
+      robotics_physical_automation: 4
+      emerging_markets: 10
+      financials_banks: 0
+      broad_index: 0
+      cash_gold_reserve: 6
+      ai_productivity_tier_c: 10
+      technology_users_outside_software: 2.5
+    old_energy_suballocation_pct:
+      legacy_broad_infrastructure: 50
+      nuclear_uranium: 50
+    new_energy_suballocation_pct:
+      grid_infrastructure: 40
+      electrification_value_chain: 30
+      nuclear_uranium: 20
+      solar_value_chain: 10
+    queue_revalidation_sectors:
+    - energy_nuclear_grid_datacenters
+  default_instrument: etf
+  conviction:
+    min_candidate_score: 7
+    min_score_advantage_vs_default: 2
+    min_timing_advantage: 5
+    require_default_comparison: true
+    require_alive_thesis: true
+    require_valuation_advantage: true
+    require_timing_advantage: true
+    replaces_etf_exposure: true
+  portfolio_manager:
+    enabled: true
+    minimum_executed_tranche_usd: 5
+    fractional_orders_supported: true
+    minimum_fractional_order_usd: 1
+    empty_portfolio_starter_usd: 5
+    damaged_thesis_max_fraction: 0.25
+    watch_thesis_max_fraction: 0.5
+    missing_global_risk_multiplier: 0.5
+    max_core_daily_bar_age_hours: 96
+    conviction_replacement_max_pct: 30
+    queue_ready_timing_score: 70
+    queue_ready_rsi_below: 50
+    queue_ready_drawdown_pct: -8
+    queue_near_ma50_pct: 3
+    queue_alert_cooldown_hours: 72
+    recommendation_expiry_days: 7
+    need_bands:
+    - min_score: 85
+      multiplier: 1.1
+    - min_score: 65
+      multiplier: 1.0
+    - min_score: 40
+      multiplier: 0.75
+    - min_score: 1
+      multiplier: 0.5
+    - min_score: 0
+      multiplier: 0.0
+    timing_bands:
+    - min_score: 81
+      multiplier: 1.25
+    - min_score: 61
+      multiplier: 1.0
+    - min_score: 41
+      multiplier: 0.65
+    - min_score: 21
+      multiplier: 0.35
+    - min_score: 0
+      multiplier: 0.0
+    diversification_multipliers:
+      HIGH: 1.1
+      MEDIUM: 1.0
+      LOW: 0.8
+      NEGATIVE: 0.0
+  strategic_priority_score_by_tier:
+    1: 4
+    2: 2
+    3: 1
+    4: 0
+  strategic_tiers:
+    1:
+    - healthcare_medtech_pharma
+    - energy_nuclear_grid_datacenters
+    - defense_aerospace
+    - cybersecurity
+    - ai_productivity_tier_c
+    2:
+    - emerging_markets
+    - critical_minerals_copper_uranium
+    - cash_gold_reserve
+    - technology_users_outside_software
+    3:
+    - ai_semiconductors
+    - robotics_physical_automation
+    4:
+    - financials_banks
+    - broad_index
+    - spacex_space_frontier
+    - quantum_pure_play
+  sector_policies:
+    healthcare_medtech_pharma:
+      thesis: Durable medical demand and scientific innovation, with new buying paced
+        to the revised 18% target.
+      core_default:
+      - XLV
+      default_alternatives: []
+      conviction_upgrades:
+      - DHR
+      - TMO
+      - MDT
+      - LLY
+      - ISRG
+      monitoring_only:
+      - VHT
+      - ABT
+      - SYK
+      - NVO
+    energy_nuclear_grid_datacenters:
+      thesis: 'ETF-first electricity-supercycle basket: grid hardware, electrification,
+        nuclear fuel-cycle and solar value chain. It benefits from power scarcity
+        without requiring one generation technology or perpetual hyperscaler capex.'
+      core_default:
+      - GRID
+      - ZAP
+      - URA
+      - TAN
+      default_alternatives: []
+      conviction_upgrades: []
+      monitoring_only:
+      - PAVE
+      - URNM
+      - ETN
+      - PWR
+      - ABBNY
+      - GEV
+      - HUBB
+      - SBGSY
+      - CCJ
+      - CEG
+      - VST
+      - DUK
+      - ETR
+      - VRT
+      - SMEGF
+      - HPS-A.TO
+      - MOD
+      - FLNC
+      - BATT
+      - BWXT
+      suballocation_pct:
+        grid_infrastructure: 40
+        electrification_value_chain: 30
+        nuclear_uranium: 20
+        solar_value_chain: 10
+        legacy_broad_infrastructure: 0
+      subgroups:
+        grid_infrastructure:
+        - GRID
+        electrification_value_chain:
+        - ZAP
+        nuclear_uranium:
+        - URA
+        - URNM
+        solar_value_chain:
+        - TAN
+        legacy_broad_infrastructure:
+        - PAVE
+    defense_aerospace:
+      thesis: Long-cycle national-security and aerospace demand; unchanged allocation.
+      core_default:
+      - ITA
+      default_alternatives:
+      - XAR
+      conviction_upgrades:
+      - LMT
+      - RTX
+      - NOC
+      - GD
+      - BAESY
+      - LHX
+      - TDG
+      - HII
+      monitoring_only:
+      - PLTR
+    ai_semiconductors:
+      thesis: A deliberately smaller, ETF-first compute sleeve with a strong brake
+        on new capital when AI-capex exposure or crowding is elevated.
+      core_default:
+      - SOXQ
+      default_alternatives: []
+      conviction_upgrades:
+      - TSM
+      - ASML
+      - AMKR
+      max_conviction_positions: 2
+      monitoring_only:
+      - SMH
+      - NVDA
+      - AVGO
+      - AMD
+      - MU
+      - AMAT
+      - LRCX
+      - MRVL
+      - INTC
+      - SOXX
+      - LITE
+      - COHR
+      - FN
+      - KLAC
+      subgroups:
+        advanced_packaging:
+        - AMKR
+        optical_infrastructure:
+        - LITE
+        - COHR
+        - FN
+    cybersecurity:
+      thesis: Structural forced spending as AI expands attack surfaces, autonomous
+        agents, identity risks and enterprise security requirements.
+      core_default:
+      - CIBR
+      default_alternatives: []
+      conviction_upgrades:
+      - PANW
+      - CRWD
+      - FTNT
+      monitoring_only:
+      - HACK
+      - BUG
+      - ZS
+      - NET
+      - OKTA
+      - S
+    critical_minerals_copper_uranium:
+      thesis: Critical minerals and strategic materials supply copper, aluminium,
+        uranium, rare earths and industrial inputs to the scientific economy.
+      core_default:
+      - PICK
+      - COPX
+      default_alternatives: []
+      conviction_upgrades:
+      - RIO
+      - BHP
+      - FCX
+      - NEO.TO
+      monitoring_only:
+      - UUUU
+      - MP
+      - SCCO
+      - ALB
+      - REMX
+      strategic_materials_watchlist:
+      - UUUU
+      - NEO.TO
+      - MP
+      ticker_caps_pct:
+        UUUU: 1.0
+        NEO.TO: 1.0
+    robotics_physical_automation:
+      thesis: Robotics, machine vision and industrial AI remain ETF-first while long-term
+        category leadership is unsettled.
+      core_default:
+      - BOTZ
+      default_alternatives:
+      - ROBO
+      conviction_upgrades: []
+      monitoring_only:
+      - ROK
+      - CGNX
+      - 6324.T
+      - 6268.T
+    emerging_markets:
+      thesis: Geographic diversification with a broad-EM anchor and a bounded China
+        satellite.
+      core_default:
+      - EEM
+      default_alternatives:
+      - VWO
+      strategic_satellites:
+      - FXI
+      conviction_upgrades:
+      - INFY
+      - BABA
+      suballocation_pct:
+        broad_em: 70
+        china: 30
+      subgroups:
+        broad_em:
+        - EEM
+        - VWO
+        china:
+        - FXI
+      satellite_overweight_penalty_points: 10
+    financials_banks:
+      thesis: Legacy zero-target sleeve. Existing holdings remain manual hold/review
+        positions; no new CORE accumulation.
+      core_default: []
+      default_alternatives: []
+      conviction_upgrades: []
+      monitoring_only:
+      - XLF
+      - KBE
+      - EUFN
+      - JPM
+      - GS
+      - MS
+      - BAC
+      - WFC
+      subgroups:
+        bank_cycle_conviction:
+        - KBE
+    broad_index:
+      thesis: Legacy zero-target sleeve. Existing broad-index holdings remain in place,
+        but no new CORE accumulation is recommended.
+      core_default: []
+      default_alternatives: []
+      conviction_upgrades: []
+      monitoring_only:
+      - VOO
+      - IVV
+      - SPY
+      - VT
+      - ACWI
+    cash_gold_reserve:
+      thesis: Preserve dry powder and a small non-equity hedge through the revised
+        6% sleeve target.
+      core_default:
+      - SGOV
+      - GLDM
+      default_alternatives:
+      - BIL
+      - IAU
+      - GLD
+      conviction_upgrades: []
+      suballocation_pct:
+        cash_short_duration: 60
+        gold: 40
+      subgroups:
+        cash_short_duration:
+        - SGOV
+        - BIL
+        gold:
+        - GLDM
+        - IAU
+        - GLD
+    ai_productivity_tier_c:
+      thesis: 'Own evidence-backed users of cheap AI compute: professional data, enterprise
+        workflows, insurance productivity and simulation software.'
+      core_default: []
+      default_alternatives: []
+      conviction_upgrades:
+      - RELX
+      - TRI
+      - SAP
+      - TRV
+      monitoring_only:
+      - NOW
+      - SPGI
+      preferred_initial:
+      - TRI
+      - RELX
+      - SAP
+      - TRV
+      secondary_watch:
+      - NOW
+      listing_policy: nyse_nasdaq_only
+      conviction:
+        require_default_comparison: false
+        require_timing_advantage: false
+      candidate_roles:
+        TRI: Professional Data / Regulated Workflows
+        RELX: Professional Information / Data + Workflow
+        SAP: Enterprise System-of-Record / AI Automation
+        TRV: Insurance Productivity / Defensive Tier C
+        DASTY: Simulation / Digital Twins / Cheap Compute
+        NOW: Enterprise Workflow Automation
+        WTKWY: Professional Data / Tax / Legal / Health Workflows
+      research_overlays:
+        TRI:
+          ai_productivity: 86
+          cheap_compute: 72
+          moat: 93
+          disruption_risk: 36
+          labor_sga: 66
+          ai_capex_correlation: 15
+          post_bubble_resilience: 91
+        RELX:
+          ai_productivity: 78
+          cheap_compute: 64
+          moat: 90
+          disruption_risk: 35
+          labor_sga: 60
+          ai_capex_correlation: 20
+          post_bubble_resilience: 90
+        SAP:
+          ai_productivity: 82
+          cheap_compute: 66
+          moat: 91
+          disruption_risk: 32
+          labor_sga: 66
+          ai_capex_correlation: 18
+          post_bubble_resilience: 88
+        TRV:
+          ai_productivity: 62
+          cheap_compute: 52
+          moat: 78
+          disruption_risk: 22
+          labor_sga: 67
+          ai_capex_correlation: 10
+          post_bubble_resilience: 92
+        DASTY:
+          ai_productivity: 83
+          cheap_compute: 88
+          moat: 91
+          disruption_risk: 30
+          labor_sga: 56
+          ai_capex_correlation: 20
+          post_bubble_resilience: 91
+        NOW:
+          ai_productivity: 88
+          cheap_compute: 70
+          moat: 84
+          disruption_risk: 46
+          labor_sga: 70
+          ai_capex_correlation: 35
+          post_bubble_resilience: 79
+        WTKWY:
+          ai_productivity: 78
+          cheap_compute: 64
+          moat: 90
+          disruption_risk: 35
+          labor_sga: 57
+          ai_capex_correlation: 15
+          post_bubble_resilience: 90
+    technology_users_outside_software:
+      thesis: Discovery-first traditional businesses with measurable AI or automation
+        improvements in labor intensity, throughput, claims, downtime, margins or
+        unit economics.
+      core_default: []
+      default_alternatives: []
+      conviction_upgrades: []
+      monitoring_only: []
+      discovery_first: true
+      mechanical_fill_allowed: false
+      required_measurable_evidence:
+      - cost_per_employee_decline
+      - claims_processing_cost_or_time_decline
+      - downtime_decline
+      - throughput_growth
+      - revenue_per_employee_growth
+      - operating_margin_expansion
+      - labor_intensity_decline
+      - automation_savings
+      - unit_economics_improvement
+  ai_cycle:
+    direct_tier_a_preferred_max_pct: 20
+    direct_tier_a_hard_review_pct: 25
+    effective_ai_capex_preferred_max_pct: 30
+    effective_ai_capex_hard_review_pct: 35
+    near_cap_buffer_pct: 2
+    near_cap_new_buy_multiplier: 0.75
+    hard_review_new_buy_multiplier: 0.5
+    tier_c_underweight_multiplier: 1.05
+    new_buy_brake_sectors:
+    - ai_semiconductors
+    - energy_nuclear_grid_datacenters
+    automatic_sales: false
+    sector_sensitivity:
+      healthcare_medtech_pharma: 0
+      energy_nuclear_grid_datacenters: 25
+      defense_aerospace: 5
+      ai_semiconductors: 90
+      cybersecurity: 15
+      critical_minerals_copper_uranium: 20
+      robotics_physical_automation: 25
+      emerging_markets: 10
+      financials_banks: 0
+      broad_index: 15
+      cash_gold_reserve: 0
+      ai_productivity_tier_c: 5
+      technology_users_outside_software: 5
+    asset_sensitivity:
+      PAVE: 5
+      URA: 5
+      GRID: 30
+      ZAP: 15
+      TAN: 5
+    theme_sensitivity:
+      memory_storage: 95
+      ai_datacenter_compute: 100
+      ai_datacenter_infrastructure: 80
+      semiconductors: 90
+      power_grid_infrastructure: 35
+      energy_infrastructure: 25
+      critical_materials: 20
+      cybersecurity: 15
+      robotics_industrial_ai: 25
+      defense_aerospace: 5
+      professional_information_analytics: 5
+      enterprise_workflow_software: 8
+      enterprise_application_software: 8
+      engineering_simulation_virtual_twins: 10
+      insurance_underwriting_claims: 0
+  logical_themes:
+    ai_physical_infrastructure:
+      allocation_type: monitoring_overlay
+      members:
+      - PAVE
+      - ETN
+      - GEV
+      - ABBNY
+      - SBGSY
+      - SMEGF
+      - PWR
+      - VRT
+      - HPS-A.TO
+      - MOD
+      description: Power, transformers, electrification, cooling and datacenter infrastructure
+        that enable scientific scaling.
+    advanced_packaging:
+      allocation_type: monitoring_overlay
+      members:
+      - SOXQ
+      - AMKR
+      description: Chip assembly and packaging capacity that can become the bottleneck
+        after compute design.
+    strategic_materials:
+      allocation_type: monitoring_only
+      members:
+      - UUUU
+      - NEO.TO
+      - MP
+      description: Rare-earth separation, permanent-magnet inputs and uranium satellites
+        inside the materials allocation.
+    optical_infrastructure:
+      allocation_type: monitoring_only
+      members:
+      - LITE
+      - COHR
+      - FN
+      description: Optical connectivity and manufacturing for datacenter scale-out;
+        valuation-sensitive watch only.
+    industrial_automation:
+      allocation_type: monitoring_overlay
+      members:
+      - ABBNY
+      - CGNX
+      - 6324.T
+      - 6268.T
+      description: Industrial automation, machine vision and precision motion components.
+    industrial_software:
+      allocation_type: monitoring_only
+      members:
+      - SNPS
+      - CDNS
+      description: Chip-design infrastructure; monitored without a separate CORE allocation.
+    water:
+      allocation_type: monitoring_only
+      members:
+      - PHO
+      - FIW
+      - XYL
+      - ECL
+      - AWK
+      - VEOEY
+    space:
+      allocation_type: opportunity_or_speculative_only
+      members:
+      - RKLB
+      - ASTS
+    quantum:
+      allocation_type: speculative_only
+      members:
+      - IONQ
+      - RGTI
+      - QBTS
+  multi_theme_attribution:
+    ABBNY:
+      primary_sector: energy_nuclear_grid_datacenters
+      themes:
+      - grid_infrastructure
+      - industrial_automation
+    AMKR:
+      primary_sector: ai_semiconductors
+      themes:
+      - ai_compute
+      - advanced_packaging
+    MOD:
+      primary_sector: energy_nuclear_grid_datacenters
+      themes:
+      - datacenter_cooling
+      - industrial_manufacturing
+    RIO:
+      primary_sector: critical_minerals_copper_uranium
+      themes:
+      - copper
+      - aluminium
+      - infrastructure_materials
+    UUUU:
+      primary_sector: critical_minerals_copper_uranium
+      themes:
+      - uranium
+      - rare_earth_processing
+quantum_pure_play:
+  core_weight: 0
+  lives_in: speculative_sleeve
+spacex_space_frontier:
+  core_weight: 0
+  lives_in: speculative_sleeve
+correlation_guardrail:
+  ai_capex_cluster:
+  - energy_nuclear_grid_datacenters
+  - defense_aerospace
+  - ai_semiconductors
+  - critical_minerals_copper_uranium
+  - robotics_physical_automation
+  max_combined_weight: 62
+  asset_cluster_caps_pct:
+    ai_semiconductor_supply_chain: 12
+    ai_physical_infrastructure: 24
+  action_if_exceeded: pause/reduce new cluster purchases + REBALANCE REVIEW; never
+    auto-sell
+  asset_clusters:
+    ai_semiconductor_supply_chain:
+      members:
+      - SOXQ
+      - SMH
+      - SOXX
+      - NVDA
+      - ASML
+      - TSM
+      - AMKR
+      - AVGO
+      - AMD
+      - MU
+      - AMAT
+      - LRCX
+      - MRVL
+      - INTC
+      - LITE
+      - COHR
+      - FN
+      etf_anchors:
+      - SOXQ
+      - SMH
+      - SOXX
+      applies_to_roles:
+      - conviction_upgrade
+      etf_anchor_penalty_points: 8
+      existing_member_penalty_points: 2
+      max_penalty_points: 12
+    ai_physical_infrastructure:
+      members:
+      - GRID
+      - PAVE
+      - ETN
+      - GEV
+      - ABBNY
+      - SBGSY
+      - SMEGF
+      - PWR
+      - VRT
+      - HPS-A.TO
+      - MOD
+      etf_anchors:
+      - GRID
+      - PAVE
+      applies_to_roles:
+      - conviction_upgrade
+      etf_anchor_penalty_points: 4
+      existing_member_penalty_points: 1
+      max_penalty_points: 7
+speculative_sleeve:
+  budget_model: independent_capital_pool
+  max_total_capital_usd: 250
+  allow_event_tickers_from_main_watchlist: true
+  max_open_spec_trades: 5
+  stop_loss:
+    normal: -10
+    volatile: -15
+  take_profit:
+    tp1: 20
+    tp2: 40
+  horizons:
+    scalp: 1-6 hours
+    intraday: same session
+    swing: 2-7 days
+    oil: 1-7 days
+  max_holding_days: 7
+  max_holding_days_by_style:
+    MOMENTUM: 7
+    SWING: 20
+  contents:
+  - quantum_pure_play
+  - tokenized_stocks
+  - unusual_volume_plays
+  - options_flow_ideas_if_available
+  volatile_beta_threshold: 1.5
+  volatile_sectors:
+  - quantum_speculative
+  - mexc_stock_futures
+  max_single_trade_usd: 50
+  auto_short:
+    enabled: false
+    reason: manual directional research only until borrow, locate, and short-specific
+      risk controls are verified
+  setup_classification:
+    pullback_rsi_low: 40
+    pullback_rsi_high: 55
+    mean_reversion_rsi_max: 35
+  entry_optimization:
+    confirmation_buffer_pct: 1.0
+    aggressive_pullback_pct: 3.0
+    low_volume_penalty: 30
+  trade_construction:
+    enabled: true
+    min_stop_pct: 2.5
+    min_stop_atr: 0.5
+    max_stop_pct: 8.0
+    atr_stop_buffer: 0.35
+    fallback_stop_pct: 7.0
+    fallback_tp1_pct: 10.0
+    fallback_tp2_pct: 16.0
+    min_rr_to_tp1: 1.2
+    same_session_max_tp1_atr: 1.5
+    multi_session_max_tp1_atr: 4.0
+    require_atr_for_direct_entry: true
+    direct_buy_min_rule_score: 60
+    event_watch_min_rule_score: 40
+    direct_buy_min_entry_quality: 65
+    direct_buy_min_idea_quality: 58
+    direct_buy_min_total_score: 64
+    direct_buy_min_technical_score: 58
+    direct_buy_min_volume_ratio: 1.0
+    allow_rules_only_direct_buy: false
+    allow_intraday_conflict_direct_buy: false
+    max_unverified_momentum_move_pct: 6.0
+    max_unverified_momentum_atr: 1.25
+    fallback_targets_max_action: armed_watch
+    high_urgency_min_rule_score: 75
+    high_urgency_requires_catalyst_or_volume: true
+    risk_plan_signal_max_age_hours: 48
+  position_sizing:
+    conservative_risk_pct: 0.25
+    normal_risk_pct: 0.5
+    high_conviction_risk_pct: 1.0
+    high_conviction_min_score: 92
+    conservative_max_score: 85
+  volume_intelligence:
+    elevated_ratio: 2.0
+    extreme_ratio: 4.0
+    thin_liquidity_usd: 500000
+    deep_liquidity_usd: 5000000
+tokenized_commodities:
+  enabled: true
+  assets:
+    XAUT:
+      enabled: true
+      asset_type: tokenized_gold
+      sector: tokenized_commodities
+      mode: speculative
+      manual_trading_enabled: true
+      signal_rollout: dry_run
+      market_data:
+        provider: coingecko
+        coingecko_id: tether-gold
+        spot_cache_seconds: 60
+        history_days: 365
+        history_cache_hours: 6
+        max_price_age_minutes: 5
+      risk:
+        max_trade_usd: 25
+        stop_loss_pct: -4
+        tp1_pct: 6
+        tp2_pct: 10
+        trailing_stop_pct: -3
+        max_holding_hours: 72
+      event_keywords:
+      - gold
+      - safe haven
+      - iran
+      - sanctions
+      - war
+      - yields
+      - dollar
+    OIL:
+      enabled: false
+      asset_type: tokenized_oil
+      sector: tokenized_commodities
+      mode: speculative
+      manual_trading_enabled: false
+      signal_rollout: disabled
+      disabled_reason: issuer, network, contract address and liquid trading pair are
+        required
+speculative_market_instruments:
+  instruments:
+  - enabled: true
+    asset_class: crude_oil
+    signal_ticker: CL=F
+    confirmation_ticker: BZ=F
+    sector: crude_oil_speculative
+    mode: speculative
+    macro_category: oil_supply_disruption
+    macro_lookback_hours: 48
+    confirmation_rsi_low: 50
+    confirmation_rsi_high: 75
+    min_relative_volume: 1.2
+    monitor_max_quote_age_minutes: 30
+mexc_stock_futures:
+  enabled: true
+  external_symbol_aliases:
+    TSMC: TSM
+    ABB: ABBN.SW
+    ADVANTEST: 6857.T
+    BRKB: BRK-B
+    AVC: 3017.TW
+    ASE: 3711.TW
+    TUC: 6274.TWO
+    YAGEO: 2327.TW
+    FANUC: 6954.T
+    MELCO: 6503.T
+    SMIC: 0981.HK
+    AKESO: 9926.HK
+    SAMSUNG: 005930.KS
+    SKHYNIX: 000660.KS
+    HYUNDAI: 005380.KS
+    XIAOMI: 1810.HK
+    ZHIPU: 2513.HK
+    GIGADEV: 603986.SS
+    HANMI: 042700.KS
+    HITACHI: 6501.T
+    KIOXIA: 285A.T
+    KUAISHOU: 1024.HK
+    LASERTEC: 6920.T
+    MEITUAN: 3690.HK
+    MINIMAX: 0100.HK
+    MURATA: 6981.T
+    FUJIKURA: 5803.T
+    FURUKAWA: 5801.T
+    DISCO: 6146.T
+    IBIDEN: 4062.T
+    KEYENCE: 6861.T
+    NEC: 6701.T
+    NAVER: 035420.KS
+    NINTENDO: 7974.T
+    PANASONIC: 6752.T
+    POPMART: 9992.HK
+    RECRUIT: 6098.T
+    RENESAS: 6723.T
+    SAMSUNGEM: 009150.KS
+    SKSQUARE: 402340.KS
+    SOFTBANK: 9984.T
+    SUMIELEC: 5802.T
+    TENCENT: 0700.HK
+    TOKYOEL: 8035.T
+    TOYOTA: 7203.T
+    ZHONGJI: 300308.SZ
+  unsupported_external_underlyings:
+  - CYBR
+  - CXMT
+  - ENFLAME
+  - MOONSHOT
+  - MITSUBISHI
+  - SHEIN
+  - OURA
+  - YMTC
+  - GUC
+  - HANWHAAERO
+  - INNOLUX
+  - INNOVENT
+  - KBFIN
+  - KBLAM
+  - KINSUS
+  - KOKUSAI
+  base_url: https://api.mexc.com/api/v1/contract
+  quote_coins:
+  - USDT
+  - USDC
+  - USD1
+  analysis_source_policy: external_underlying_only
+  external_scan_batch_size: 40
+  scan_rotation_hours: 4
+  execution_quality:
+    enabled: true
+    activation_price_source: external_underlying
+    timeout_seconds: 10
+    max_age_seconds: 30
+    max_abs_basis_pct: 2.0
+    max_spread_pct: 0.75
+    max_mark_last_divergence_pct: 1.0
+    check_depth: false
+  offsession_spec:
+    enabled: false
+    interval_minutes: 15
+    max_watches_per_cycle: 0
+    max_parallel_requests: 4
+    native_discovery_deadline_seconds: 75
+    base_urls:
+    - https://api.mexc.com/api/v1/contract
+    - https://contract.mexc.com/api/v1/contract
+    timeout_seconds: 5
+    kline_lookback_hours: 48
+    max_quote_age_seconds: 45
+    max_bar_age_minutes: 20
+    breakout_lookback_15m_bars: 8
+    confirmation_bars: 2
+    require_1h_non_down: false
+    max_breakout_extension_pct: 3.0
+    min_structural_stop_pct: 0.75
+    max_spread_pct: 0.75
+    max_fair_last_divergence_pct: 1.0
+speculative_risk_monitor:
+  enabled: false
+  interval_minutes: 5
+  send_telegram: true
+  require_realtime_equities: true
+  alert_cooldown_minutes: 360
+  trailing_stop_pct: -5
+  breakeven_trigger_r: 0.8
+trade_replay:
+  enabled: true
+  interval_minutes: 20
+spec_consult_replay:
+  enabled: false
+  interval_minutes: 20
+risk_rules:
+  weight_base: long_term_book
+  max_single_core_stock_weight: 7
+  ticker_max_core_weight_pct:
+    UUUU: 1.0
+    NEO.TO: 1.0
+  max_hype_stock_weight: 3
+  max_quantum_total_weight: 0
+  max_spacex_weight: 5
+  preferred_spacex_initial_weight: 1-2
+  min_cash_gold_reserve: 5
+  no_auto_trading: true
+  user_confirmation_required: true
+core_eligibility:
+  excluded_tickers:
+  - RKLB
+  - ASTS
+  - IONQ
+  - RGTI
+  - QBTS
+  require_positive_earnings_and_fcf_for_individual_stocks: true
+  non_earnings_override_tickers: []
+  blocked_event_types:
+  - dilution
+  - convertible_notes
+  - secondary_offering
+mode_policy:
+  ticker_modes:
+    RKLB:
+    - opportunity
+    - speculative
+    ASTS:
+    - opportunity
+    - speculative
+    IONQ:
+    - speculative
+    RGTI:
+    - speculative
+    QBTS:
+    - speculative
+    XAUT:
+    - speculative
+    OIL:
+    - speculative
+    CL=F:
+    - speculative
+valuation_gate:
+  condition: forward_pe <= own_avg_pe * tolerance
+  tolerance: 1.1
+  if_failed: downgrade action to watch_only, valuation extended (even on a strong
+    technical dip)
+  cache_ttl_hours: 24
+macro_kill_switch:
+  hyperscalers:
+  - MSFT
+  - GOOGL
+  - AMZN
+  - META
+  trigger: aggregate y/y hyperscaler capex growth guidance decelerates 2 consecutive
+    quarters
+  source: quarterly earnings calls / 10-Q capex guidance (manual in MVP)
+  action: portfolio-wide review alert, NOT auto-sell; freeze new ai_capex_cluster
+    buys
+  state: inactive
+macro_watch:
+  enabled: true
+  channels: []
+  keyword_categories:
+    hyperscaler_capex:
+    - capex
+    - data center
+    - data centre
+    - hyperscaler
+    - cloud spending
+    - ai infrastructure
+    tariffs_trade:
+    - tariff
+    - trade war
+    - export control
+    - sanctions
+    - embargo
+    geopolitics:
+    - war
+    - invasion
+    - strike
+    - missile
+    - conflict
+    - ceasefire
+    - taiwan
+    rates_fed:
+    - fed
+    - fomc
+    - powell
+    - interest rate
+    - rate hike
+    - rate cut
+    china_chips:
+    - china
+    - chip export
+    - semiconductor ban
+    - export ban
+    oil_supply_disruption:
+    - houthi
+    - red sea
+    - hormuz
+    - strait of hormuz
+    - persian gulf
+    - tanker
+    - vessel
+    - shipping
+    - crude
+    - oil supply
+    - opec
+    - хуситы
+    - хусит
+    - красное море
+    - ормуз
+    - ормузский пролив
+    - персидский залив
+    - танкер
+    - судно
+    - нефть
+    - поставки нефти
+    - опек
+  severity_weights:
+    hyperscaler_capex: 1.5
+    tariffs_trade: 1.0
+    geopolitics: 0.8
+    rates_fed: 1.0
+    china_chips: 1.2
+    oil_supply_disruption: 1.0
+  kill_switch_candidate_threshold: 2.0
+  channel_silence_minutes: 360
+  low_signal_patterns:
+  - ^/
+  - join our
+  - airdrop
+  - giveaway
+  - referral
+  digest_lookback_days: 7
+social_watch:
+  enabled: false
+  subreddits:
+  - wallstreetbets
+  - pennystocks
+  - stocks
+  lookback_hours: 24
+  history_days: 14
+  acceleration_threshold: 2.0
+  min_mentions: 3
+public_narrative:
+  enabled: true
+  window_minutes: 60
+  baseline_hours: 24
+  acceleration_threshold: 2.0
+  min_mentions: 3
+  min_independent_sources: 2
+  snapshot_bucket_minutes: 10
+semis_buy_grid:
+  base_thresholds:
+    starter:
+    - -10
+    - -15
+    add_1:
+    - -20
+    - -25
+    add_2:
+    - -30
+    - -35
+    deep_value: -40
+  beta_adjust: true
+  sector_avg_beta: 1.4
+  valuation_gate_required: true
+technical_thresholds:
+  rsi_overbought: 70
+  rsi_oversold: 30
+  drawdown_starter: -10
+  drawdown_add: -20
+  near_high_pct: -5
+  sector_band: 1.0
+market_regime:
+  vix_low: 15
+  vix_high: 25
+relative_strength:
+  leading_min_pct: 5.0
+  lagging_max_pct: -5.0
+speculative_thresholds:
+  unusual_volume_ratio: 2.0
+  breakout_rsi_low: 55
+  breakout_rsi_high: 75
+  already_pumped_rsi: 80
+scoring:
+  core_score:
+    weights:
+      sector_underweight: 3
+      sector_missing: 4
+      drawdown_attractive: 2
+      valuation_gate_passed: 2
+      thesis_alive: 2
+      quality_asset: 1
+      news_positive_or_neutral: 1
+      sector_overweight: -3
+      valuation_gate_failed: -3
+      bad_company_news: -3
+      hype_overload: -2
+    include_in_report_if: 5
+  opportunity_score:
+    weights:
+      quality_dip: 3
+      post_earnings_overreaction: 2
+      institutional_accumulation: 2
+      positive_news_catalyst: 3
+      negative_news_catalyst: -4
+      strong_sector_thesis: 2
+      technical_support: 1
+      sector_crowded: -2
+      valuation_extreme: -3
+    include_in_report_if: 4
+  speculative_score:
+    weights:
+      unusual_volume: 2
+      whale_activity: 2
+      insider_buying: 3
+      narrative_acceleration: 1
+      breakout_setup: 2
+      already_pumped_too_much: -3
+      no_exit_plan: -2
+    include_in_report_if: 6
+budgeting:
+  monthly_core_budget_usd: 250
+data_source_resilience:
+  primary: alpaca_market_data_when_configured
+  fallback:
+  - yfinance
+  - stooq_csv
+  - alpha_vantage_free_tier
+  on_all_sources_fail: log error, skip ticker for this run, do not block digest
+  cache_ttl_hours: 12
+sell_trim_rules:
+  core_trim:
+    take_profit_pct: 25
+    rsi_overbought: 72
+    action: trim_partial (25-33%), keep core thesis position
+  correlation_trim:
+    trigger: ai_capex_cluster combined weight > correlation_guardrail.max_combined_weight
+    action: REBALANCE REVIEW; pause/reduce new cluster purchases and use new capital
+      elsewhere; never auto-sell
+  thesis_broken:
+    action: full review — sell if thesis invalidated, not on price alone
+news:
+  providers:
+    primary_rss:
+      enabled: false
+      request_timeout_seconds: 8
+      max_parallel_feeds: 6
+      max_items_per_feed: 80
+      max_age_hours: 24
+      feeds: []
+    alpaca:
+      enabled: true
+      lookback_hours: 72
+      limit: 50
+      max_pages: 2
+      max_symbols_per_request: 50
+      max_requests_per_run: 8
+      request_timeout_seconds: 10
+    finnhub:
+      enabled: true
+      lookback_days: 2
+      limit_per_ticker: 8
+      max_calls_per_run: 55
+      market_categories:
+      - general
+      - merger
+      request_timeout_seconds: 12
+    yfinance_fallback: true
+    yfinance_max_fallback_tickers_per_run: 12
+    yfinance_max_age_hours: 18
+    yfinance_request_timeout_seconds: 8
+  top_n: 35
+  max_age_days: 5
+  title_similarity_threshold: 0.85
+  impact_keywords:
+    high:
+    - earnings
+    - guidance
+    - downgrade
+    - upgrade
+    - acquisition
+    - merger
+    - lawsuit
+    - bankruptcy
+    - sec
+    - recall
+    - contract
+    - breakthrough
+    - outage
+    - ban
+    - tariff
+    - sanction
+    medium:
+    - analyst
+    - forecast
+    - launch
+    - partnership
+    - expansion
+    - layoff
+    - dividend
+    - buyback
+  positive_words:
+  - beat
+  - surge
+  - jump
+  - upgrade
+  - record
+  - wins
+  - approval
+  - breakthrough
+  - raises
+  - soars
+  negative_words:
+  - miss
+  - plunge
+  - downgrade
+  - cut
+  - probe
+  - lawsuit
+  - recall
+  - halt
+  - warns
+  - slumps
+  - fraud
+  source_quality:
+    default_tier: secondary
+    official:
+    - SEC EDGAR
+    - USAspending
+    - ClinicalTrials.gov
+    - Business Wire
+    - GlobeNewswire
+    - GlobeNewswire Public Companies
+    - GlobeNewswire Earnings
+    - GlobeNewswire M&A
+    - GlobeNewswire Contracts
+    - GlobeNewswire Clinical Studies
+    - GlobeNewswire Technology
+    - PR Newswire
+    trusted:
+    - Reuters
+    - Bloomberg
+    - The Wall Street Journal
+    - Associated Press
+    - CNBC
+    - MT Newswires
+    - Barrons.com
+    secondary:
+    - Investing.com
+    - Investor's Business Daily
+    - Barchart
+    - TheStreet
+    - Benzinga
+    - Yahoo Finance
+    - Finnhub
+    opinion:
+    - Motley Fool
+    - Simply Wall St.
+    - Zacks
+    - 24/7 Wall St.
+    - StockStory
+    - Insider Monkey
+    social:
+    - Stocktwits
+    - Yahoo Finance Video
+    weights:
+      official: 1.25
+      trusted: 1.1
+      secondary: 0.9
+      opinion: 0.65
+      social: 0.45
+whale:
+  form4_enabled: true
+  thirteen_f_enabled: true
+  options_flow_enabled: false
+  use_as: trend confirmation, NOT a same-day buy signal
+  tracked_institutions:
+    0001067983: Berkshire Hathaway
+    0001350694: Bridgewater Associates
+    0001037389: Renaissance Technologies
+    0001336528: Baupost Group
+    0001649339: Scion Asset Management
+llm:
+  effort: medium
+  max_tokens: 8000
+  repair_retries: 2
+  confidence_caveat: verbal hedge, NOT a calibrated probability (§14); calibrate vs
+    alerts.outcome
+reports:
+  benchmark:
+  - VOO
+  - ACWI
+  weekly_window_days: 7
+  monthly_window_days: 30
+  weekly_day: fri
+  monthly_day: 1
+trade_signals:
+  enabled: true
+  runs_per_day: 2
+  send_no_trade: false
+  max_signals_per_run: 3
+  max_armed_watches_per_run: 3
+  max_watches_per_mode:
+    opportunity: 2
+    speculative: 1
+    core: 1
+  opportunity_watch_min_quality: 55
+  opportunity_watch_min_confidence_adjusted_quality: 45
+  opportunity_watch_blocked_entry_qualities:
+  - poor
+  - too_late
+  max_data_blocked_alerts_per_run: 1
+  armed_watch_size_pct: 0.5
+  review_candidates_per_lane: 3
+  max_review_candidates_per_run: 9
+  review_candidate_reservations_by_mode:
+    core: 3
+    opportunity: 3
+    speculative: 3
+  min_score_core: 70
+  min_score_opportunity: 75
+  min_score_speculative: 55
+  min_trade_usd: 10
+  max_core_trade_pct_of_remaining_monthly_budget: 0.25
+  max_core_trade_usd: 25
+  ticker_trade_caps_usd:
+    RKLB:
+      opportunity: 10
+      speculative: 10
+  max_opportunity_trade_pct_of_remaining_monthly_budget: 0.5
+  dedupe_window_hours: 48
+  upgrade_score_delta: 10
+  opportunity_material_notification_cooldown_hours: 168
+  material_notification_cooldown_hours: 48
+  require_manual_confirmation: true
+armed_watch:
+  enabled: true
+  timezone: America/New_York
+  interval_minutes: 5
+  active_start: 09:35
+  active_end: '15:55'
+  max_watches_per_cycle: 50
+  manual_session_context_buffer_pct: 1.5
+  support_tolerance_pct: 1.0
+  breakout_min_volume_ratio: 1.25
+  require_agent_review_for_entry_ready: true
+  require_complete_agent_pipeline_for_auto_spec_watch: true
+  require_current_event_check_for_auto_spec_watch: true
+  min_live_rr_to_tp1: 1.3
+  min_activation_stop_pct: 2.5
+  max_activation_stop_pct: 6.0
+  max_breakout_extension_pct: 2.5
+  level_freshness:
+    max_age_hours_by_mode:
+      core: 120
+      opportunity: 48
+      speculative: 8
+    max_distance_from_entry_pct: 5.0
+  send_telegram: true
+  expiry_days_by_mode:
+    core: 30
+    opportunity: 14
+    speculative: 7
+mode_lifecycle:
+  momentum:
+    status: ARCHIVED
+    archived_at: '2026-10-07'
+    allow_background: false
+    allow_manual_runtime: false
+    reason: Archived by user; retain history only and consume no agent credits.
+  swing:
+    status: ARCHIVED
+    archived_at: '2026-10-07'
+    allow_background: false
+    allow_manual_runtime: false
+    reason: Archived by user; retain history only and consume no agent credits.
+mexc_spec_routine:
+  enabled: false
+  timezone: America/New_York
+  premarket:
+    enabled: false
+    time: 08:05
+  opening:
+    enabled: false
+    time: '10:05'
+  agent_batch_size: 2
+  agent_deadline_seconds: 300
+  final_review_reserve_seconds: 120
+  research_request_timeout_seconds: 25
+  max_final_review_recovery_calls: 1
+  agent_request_timeout_seconds: 20
+  require_research_brief_for_auto_watch: true
+  min_outbound_confidence: 65
+  warm_watch_score_min: 42
+  warm_watch_send_telegram: true
+  warm_watch_digest_limit: 3
+  quote_stage_max_workers: 8
+  quote_stage_deadline_seconds: 90
+  quote_retry_limit: 48
+  quote_retry_max_workers: 6
+  quote_retry_deadline_seconds: 60
+  construction_deep_limit: 72
+  construction_retry_limit: 48
+  construction_retry_max_age_hours: 72
+  first_pass_use_cache: true
+  news_agent_request_timeout_seconds: 25
+  news_agent_max_timeout_failures: 2
+  news_classifier_recovery_rounds: 2
+  news_classifier_recovery_max_items: 24
+  news_agent_recovery_timeout_seconds: 20
+  research_timeout_recovery_calls: 1
+  candidate_news_web_fallback_max_tickers: 16
+  candidate_news_web_fallback_max_headlines: 1
+  news_total_stage_deadline_seconds: 120
+  broad_news_stage_deadline_seconds: 55
+  broad_news_universe_size: 96
+  candidate_news_stage_deadline_seconds: 60
+  agent_min_reserve_seconds: 150
+  max_scan_seconds: 900
+  routing_reserve_seconds: 45
+  watch_expiry_hours: 24
+  qualified_queue_expiry_hours: 48
+  display_timezone: Europe/Minsk
+  send_telegram: true
+manual_equity_armed_watch:
+  enabled: true
+  plans: {}
+crypto_armed_watch:
+  enabled: true
+  interval_minutes: 5
+  max_execution_basis_pct: 0.25
+  max_execution_spread_pct: 0.15
+  plans: {}
+portfolio_guardian:
+  enabled: true
+  timezone: America/New_York
+  daily_time: '16:20'
+  weekly_day: fri
+  weekly_time: '16:35'
+  send_telegram: true
+  position_drawdown_alert_pct: 15
+  portfolio_drawdown_alert_pct: 10
+  buy_the_dip_drawdown_pct: 15
+  allocation_drift_alert_pct: 5
+  negative_news_min_relevance: 2.0
+signal_calibration:
+  enabled: true
+  lookback_days: 90
+  min_decided_per_mode: 30
+  tighten_if_win_rate_below_pct: 45
+  tighten_step_points: 5
+  max_threshold: 95
+  include_in_weekly_report: true
+  auto_apply: false
+accumulation_phase:
+  enabled: true
+  expected_months: 24
+  core_buildout_enabled: true
+  prefer_underweight_core_sectors: true
+  pacing:
+    enabled: true
+    rollout_stage: live
+    min_floor_pct_of_tranche: 25
+    persistence_days_required: 3
+    max_gap_fill_pct_per_cycle: 35
+    relative_strength_scope_check: true
+    urgency_score_per_month: 2
+    urgency_score_cap: 20
+    drawdown_score_per_multiplier: 8
+    accelerator_tiers:
+      mild:
+        drawdown_pct_min: -8
+        drawdown_pct_max: -15
+        multiplier: 1.5
+      good:
+        drawdown_pct_min: -15
+        drawdown_pct_max: -25
+        multiplier: 2.5
+      deep:
+        drawdown_pct_min: -25
+        multiplier: 3.0
+        requires_thesis_alive: true
+trade_budgets:
+  core_monthly_usd: null
+  opportunity_monthly_usd: 100.0
+  speculative_monthly_usd: 250.0
+  enforce_budget_separation: true
+routine_jobs:
+  enabled: true
+  timezone: America/New_York
+  pre_market:
+    enabled: true
+    time: 08:35
+    purpose: context_building_and_candidate_ranking
+    send_signals: true
+    min_score_multiplier: 1.05
+    speculative_min_score_multiplier: 1.0
+  mid_session:
+    enabled: false
+    time: '12:30'
+    purpose: confirmation_and_actionable_signals
+    send_signals: true
+    confirm_previous_candidates: true
+    allow_signal_upgrades: true
+  opportunity_recheck:
+    enabled: true
+    time: 09:50
+    purpose: fresh_price_and_event_recheck_for_existing_opportunity_research
+    max_candidates: 36
+    send_signals: true
+  post_close:
+    enabled: true
+    time: '16:15'
+    purpose: opportunity_expectation_refresh
+    send_signals: true
+event_monitor:
+  enabled: true
+  timezone: America/New_York
+  rollout_stage: live
+  observe_days_before_review: 5
+  debounce_minutes: 10
+  ticker_cooldown_minutes: 90
+  deferred_events_per_run: 10
+  deferred_event_max_age_minutes: 120
+  event_trigger_stale_after_seconds: 180
+  event_trigger_lease_stale_after_seconds: 180
+  max_llm_runs_per_day: 0
+  reserved_critical_llm_runs_per_day: 0
+  max_tickers_per_run: 3
+  priority_universe_limit: 120
+  freshness:
+    news_regular_max_age_minutes: 180
+    news_off_hours_max_age_minutes: 1080
+    primary_max_age_minutes: 1440
+  hot_news:
+    enabled: true
+    interval_minutes: 5
+    active_start: 06:00
+    active_end: '18:00'
+    max_tickers: 10
+    speculative_tickers: 3
+    macro_ticker_lookback_minutes: 120
+    finnhub_max_calls_per_run: 12
+    yfinance_max_fallback_tickers_per_run: 4
+    top_n: 16
+    include_opening_queue: true
+    include_holdings: true
+    include_armed_watches: true
+    include_pending_signals: true
+    include_speculative: true
+  news:
+    enabled: true
+    interval_minutes: 10
+    poll_batch_size: 12
+    sticky_spec_tickers: 4
+    active_start: 07:00
+    active_end: '18:00'
+    min_relevance: 2.0
+    minimum_trigger_tier: trusted
+    corroboration_tiers:
+    - official
+    - trusted
+    corroboration_lookback_hours: 72
+    high_priority_event_types:
+    - earnings
+    - guidance
+    - contract
+    - regulation
+    - dilution
+    - lawsuit
+    - downgrade
+    - acquisition
+    - bankruptcy
+    - recall
+    - insider
+    - filing
+    - federal_contract
+    - clinical_trial_results
+    - clinical_trial_started
+    - clinical_trial_setback
+    - ownership_filing
+    - insider_buy
+    - insider_sell
+  sec:
+    enabled: true
+    interval_minutes: 5
+    active_start: 06:00
+    active_end: '20:00'
+  official:
+    enabled: true
+    times:
+    - 07:15
+    - '12:15'
+    - '16:15'
+  market:
+    enabled: true
+    interval_minutes: 5
+    poll_batch_size: 12
+    sticky_spec_tickers: 4
+    active_start: 09:30
+    active_end: '15:45'
+    core_drop_trigger_pct: -4.0
+    opportunity_drop_trigger_pct: -5.0
+    speculative_up_trigger_pct: 2.5
+    speculative_15m_trigger_pct: 1.5
+    speculative_down_trigger_pct: -4.0
+    speculative_min_relative_volume: 1.5
+    options_proxy_enabled: true
+    max_options_snapshots_per_run: 1
+    options_max_days_to_expiry: 45
+    discovery_tickers:
+    - IONQ
+    - RGTI
+    - QBTS
+    - RKLB
+    - ASTS
+    - PLTR
+    - VRT
+    - GEV
+    - MP
+    - ALB
+    - CCJ
+    - CRWD
+    - NET
+    - MRVL
+  overnight:
+    enabled: true
+    interval_minutes: 5
+    afterhours_start: '16:05'
+    calendar_universe_limit: 500
+    bulk_calendar_refresh_hours: 12
+    queue_lookback_days: 1
+    queue_lookahead_days: 1
+    active_queue_limit: 40
+    quote_tickers_per_run: 20
+    news_tickers_per_run: 20
+    news_sticky_tickers: 4
+    minimum_news_relevance: 1.5
+    major_gap_alert_pct: 4.0
+    max_gap_digest_items: 5
+    max_gap_digests_per_session: 1
+    premarket_report_min_gap_pct: 2.0
+    premarket_report_times:
+    - 07:00
+    - 08:15
+    - 09:20
+    opening_priority_limit: 12
+    opening_dispatch_limit: 2
+    send_opening_review_alerts: false
+    opening_min_relative_volume: 1.2
+    minimum_vwap_reclaim_pct: -0.2
+    no_chase_gap_pct: 8.0
+official_catalysts:
+  sec:
+    enabled: true
+    feed_count: 200
+    excerpt_chars: 12000
+    min_form4_value_usd: 25000
+    forms:
+    - 8-K
+    - 6-K
+    - 10-Q
+    - 10-K
+    - 20-F
+    - 40-F
+    - 4
+    - 4/A
+    - SC 13D
+    - SC 13D/A
+    - SC 13G
+    - SC 13G/A
+    - S-1
+    - S-3
+    - S-3ASR
+    - 424B3
+    - 424B4
+    - 424B5
+    - 144
+  federal_awards:
+    enabled: true
+    lookback_days: 7
+    min_transaction_amount_usd: 500000
+    max_results: 100
+    recipient_aliases:
+      LMT:
+      - LOCKHEED MARTIN
+      RTX:
+      - RAYTHEON
+      - RTX CORPORATION
+      NOC:
+      - NORTHROP GRUMMAN
+      GD:
+      - GENERAL DYNAMICS
+      LHX:
+      - L3HARRIS
+      HII:
+      - HUNTINGTON INGALLS
+      RKLB:
+      - ROCKET LAB
+      PLTR:
+      - PALANTIR
+  clinical_trials:
+    enabled: true
+    lookback_days: 3
+    page_size: 5
+    sponsors:
+      LLY: Eli Lilly
+      NVO: Novo Nordisk
+      MDT: Medtronic
+      ABT: Abbott
+event_calendar:
+  enabled: true
+  lookahead_days: 21
+  overnight_lookback_days: 1
+  refresh_hours: 6
+  max_tickers_per_refresh: 35
+  fetch_workers: 6
+  fail_closed_on_unknown_speculative: false
+  sources:
+  - alpaca
+  - yfinance
+  finnhub_earnings_enabled: false
+  block_days_before_earnings:
+    core: 3
+    opportunity: 3
+    speculative: 3
+  block_days_after_earnings: 0
+  entry_readiness_policy:
+    readiness_caps_by_trading_days:
+      1: 20
+      3: 35
+      5: 50
+    post_event_rebuild_trading_days: 1
+  post_earnings_fast_lane:
+    enabled: true
+    allowed_modes:
+    - opportunity
+    - speculative
+    max_trading_days_after_earnings: 1
+    max_current_entry_readiness: 70
+  post_earnings_safety:
+    assessment_window_trading_days: 10
+    material_gap_pct: 12.0
+    minimum_post_gap_bars: 4
+    confirmation_buffer_pct: 1.0
+    max_preferred_confirmation_distance_pct: 15.0
+    max_preferred_confirmation_distance_atr: 4.0
+  block_days_around_reorganization: 5
+  hard_block_event_types:
+  - earnings
+  - reverse_split
+  - forward_split
+  - unit_split
+  - cash_merger
+  - stock_merger
+  - stock_and_cash_merger
+  - spin_off
+  - redemption
+  - reorganization
+strategic_universe:
+  enabled: true
+  scan_all_watchlist_assets: true
+  core_preselect_per_sector: 2
+  core_deep_review_limit: 16
+  opportunity_deep_review_limit: 18
+  opportunity_valuation_context_limit: 3
+  opportunity_signal_valuation_context_limit: 8
+  bulk_skip_metadata_threshold: 25
+  news_company_batch_size: 52
+  news_catalyst:
+    enabled: true
+    allowed_source_tiers:
+    - official
+    - trusted
+    allowed_event_strengths:
+    - medium
+    - high
+    allowed_catalyst_qualities:
+    - medium
+    - strong
+    reject_if_already_priced_in:
+    - likely
+    require_positive_sentiment: true
+    require_opportunity_agent_approval: true
+    require_final_signal_review: true
+sector_discovery:
+  enabled: true
+  refresh_hours: 6
+  retention_hours: 36
+  stale_retention_hours_on_error: 72
+  max_total_candidates: 30
+  max_active_candidates_per_routine: 12
+  max_per_sector: 5
+  screen_size_per_direction: 10
+  min_price_usd: 3
+  min_market_cap_usd: 300000000
+  min_avg_volume_3m: 300000
+  min_day_volume: 100000
+  min_abs_change_pct: 2.0
+  exchanges:
+  - NMS
+  - NYQ
+  - ASE
+  - NGM
+  - NCM
+  industry_profiles:
+    healthcare_medtech_pharma:
+    - Biotechnology
+    - Diagnostics & Research
+    - Drug Manufacturers—General
+    - Drug Manufacturers—Specialty & Generic
+    - Medical Devices
+    - Medical Instruments & Supplies
+    energy_nuclear_grid_datacenters:
+    - Uranium
+    - Utilities—Diversified
+    - Utilities—Independent Power Producers
+    - Utilities—Regulated Electric
+    - Utilities—Renewable
+    - Electrical Equipment & Parts
+    defense_aerospace:
+    - Aerospace & Defense
+    ai_semiconductors:
+    - Semiconductors
+    - Semiconductor Equipment & Materials
+    cybersecurity:
+    - Software—Infrastructure
+    critical_minerals_copper_uranium:
+    - Copper
+    - Uranium
+    - Other Industrial Metals & Mining
+    - Specialty Chemicals
+    water_infrastructure:
+    - Utilities—Regulated Water
+    - Pollution & Treatment Controls
+    spacex_space_frontier:
+    - Aerospace & Defense
+    financials_banks:
+    - Banks—Diversified
+    - Banks—Regional
+    - Capital Markets
+  name_keyword_filters:
+    cybersecurity:
+    - cyber
+    - security
+    - identity
+    - cloudflare
+    - sentinel
+    - palo alto
+    spacex_space_frontier:
+    - space
+    - satellite
+    - rocket
+    - orbital
+    - launch
+intraday_data:
+  enabled: true
+  primary_provider: alpaca
+  fallback_provider: twelve_data_then_yfinance
+  timeframe_provider: twelve_data
+  twelve_data:
+    interval: 5min
+    outputsize: 500
+    max_symbols_per_run: 8
+    reserved_credits_for_timeframes: 3
+    timeframe_outputsize: 2600
+    rvol_min_comparison_sessions: 3
+    max_credits_per_minute: 8
+    max_credits_per_day: 800
+    timeout_seconds: 15
+  alpaca_feed: iex
+  interval: 5Min
+  lookback_days: 5
+  include_premarket: true
+  max_snapshot_age_minutes: 15
+opportunity_v2:
+  enabled: true
+  horizon_months:
+  - 1
+  - 24
+  sweet_spot_months:
+  - 3
+  - 12
+  provider_timeout_seconds: 12
+  provider_priority:
+  - fmp
+  - yahoo
+  - finnhub
+  - benzinga
+  provider_disabled_capabilities:
+    finnhub:
+    - analyst_actions
+    - price_targets
+  analyst_action_max_age_days: 90
+  estimate_refresh_job: post_close
+  research_expectation_min: 55
+  signal_review_quality_min: 60
+  provider_tickers_per_run: 8
+  provider_workers: 4
+  deterministic_shortlist_limit: 10
+  llm_review_limit: 5
+  max_telegram_ideas: 2
+  score_weights:
+    expectation_change: 0.25
+    fundamental_inflection: 0.2
+    valuation: 0.15
+    catalyst_path: 0.15
+    price_dislocation: 0.1
+    company_quality: 0.1
+    ownership_context: 0.05
+  timing:
+    aligned_uptrend_bonus: 8
+    below_200dma_penalty: 12
+    near_high_extended_penalty: 10
+    constructive_volume_bonus: 4
+    climactic_volume_penalty: 8
+  institution_tiers:
+    A:
+    - Goldman Sachs
+    - JPMorgan
+    - Morgan Stanley
+    - Bank of America
+    - UBS
+    - Citi
+    - Barclays
+    - Jefferies
+    - Deutsche Bank
+    B: []
+    C: []
+emerging_discovery:
+  research_refresh_max_age_days: 10
+  research_retry_delay_hours: 12
+  enabled: true
+  version: '2.2'
+  dry_run_default: false
+  automatic_trades: 0
+  manual_confirmation_required: true
+  market_cap_min: 150000000
+  market_cap_max: 15000000000
+  minimum_avg_dollar_volume_usd: 100000
+  liquidity_hard_filter: false
+  event_lookback_hours: 96
+  universe_scan_limit: 10000
+  nightly_universe_scan_enabled: true
+  nightly_evidence_lookback_days: 45
+  nightly_prefilter_min: 12
+  triage_candidate_limit: 18
+  full_candidate_limit: 20
+  full_source_oversample_factor: 3
+  market_cap_enrichment_limit: 24
+  funnel_experiment:
+    version: EBD-FUNNEL-ABC-v1
+    issuer_window_max: 240
+    cap_cache_max_age_hours: 12
+    approved_external_calls: false
+    preflight_max_seconds: 120
+    incremental_market_data_calls: 0
+    incremental_web_candidates: 0
+    incremental_agent_calls: 0
+    incremental_spend_usd: null
+  web_enrichment_enabled: true
+  web_top_n: 8
+  agent_payload_max_chars: 22000
+  agent_evidence_limit: 28
+  agent_request_timeout_seconds: 60
+  agent_provider_retry_enabled: false
+  agent_recovery_attempts: 1
+  agent_recovery_timeout_seconds: 25
+  agent_recovery_provider_retry_enabled: true
+  agent_circuit_breaker_failures: 2
+  semantic_candidate_limit_triage: 6
+  semantic_candidate_limit_full: 20
+  semantic_candidate_limit_theme: 6
+  semantic_runtime_budget_triage_seconds: 300
+  semantic_runtime_budget_full_seconds: 1200
+  semantic_runtime_budget_theme_seconds: 480
+  promotion_business_discovery_min: 65
+  promotion_survivability_min: 55
+  promotion_evidence_quality_min: 60
+  anti_shitco_hard_flags:
+  - GOING_CONCERN
+  - REVERSE_SPLIT
+  - AUDITOR_ISSUE
+  cooldown_days: 30
+  telegram_max_items: 5
+  watch_send_telegram: true
+  watch_business_discovery_min: 58
+  watch_theme_unresolved_min: 68
+  watch_evidence_quality_min: 55
+  watch_freshness_min: 50
+  watch_semantic_statuses:
+  - COMPLETE
+  - BUSINESS_CHANGE_UNCONFIRMED
+  - THEME_UNRESOLVED
+  watch_allowed_stages:
+  - full
+  watch_quote_required: true
+  watch_quote_max_age_hours: 96
+  send_telegram: true
+  schedules:
+    timezone: America/New_York
+    triage_times:
+    - 08:35
+    - '12:45'
+    - '17:15'
+    nightly_full:
+      enabled: true
+      time: '19:10'
+    weekly_theme_review:
+      enabled: true
+      day: sat
+      time: '10:30'
+    attribution:
+      enabled: true
+      day: sun
+      time: '11:00'
+emerging_inflection_trading:
+  enabled: true
+  version: EIT-MASTER-v0.1.2-SHADOW
+  shadow_only: true
+  eit_capital_enabled: false
+  eit_capital_amount: null
+  shadow_reference_capital_usd: 10000
+  paper_pilot:
+    enabled: true
+    version: EIT-PAPER-PILOT-v1.0.3
+    discovery_variant: CONTROL
+    trigger_confirmation: COMPLETED_DAILY_CLOSE
+    event_lookahead_days: 98
+    execution_instrument: VIRTUAL_UNDERLYING_EQUITY
+  intake:
+    max_source_age_days: 14
+    min_business_score: 58
+    min_evidence_confidence: 65
+    min_survivability_score: 55
+    min_avg_dollar_volume_usd: 250000
+    max_candidates_per_run: 12
+  setup:
+    policy_version: eit-structure-v0.1
+    four_hour_policy: OPTIONAL
+    horizon_days: 84
+    expiry_days: 15
+    min_history_bars: 60
+    minimum_gross_rr: 2.5
+    max_quote_age_minutes_rth: 30
+    max_quote_age_hours_offsession: 96
+  shadow_risk:
+    risk_per_trade_pct: 0.5
+    max_position_cash_pct: 20
+    max_cluster_heat_pct: 1.5
+    max_total_heat_pct: 4.0
+    regime_version: eit-regime-v0.1
+    regime_multipliers:
+      RISK_ON: 1.0
+      NEUTRAL_ROTATION: 0.75
+      RISK_OFF: 0.4
+      VOLATILITY_SHOCK: 0.0
+      UNKNOWN: 0.0
+  winner_management:
+    version: eit-winners-v0.1
+    policy_b_partial_fraction: 0.25
+    policy_b_partial_at_r: 2.0
+    trailing_lookback_days: 20
+  shadow_fill:
+    version: eit-next-observation-simplified-v1
+    adverse_slippage_bps: 0
+  schedules:
+    enabled: true
+    timezone: America/New_York
+    intake_time: '19:45'
+    premarket_time: 08:10
+    postmarket_time: '16:55'
+    weekly_day: sat
+    weekly_time: '11:45'
+    armed_interval_minutes: 15
+opportunity_discovery_v3:
+  enabled: true
+  narrative_scan_enabled: true
+  agent_review_deadline_seconds: 180
+  agent_request_timeout_seconds: 30
+  final_review_request_timeout_seconds: 45
+  final_review_recovery_calls: 2
+  research_priority_min: 58
+  telegram_discovery_min_confidence: 45
+  watch_priority_min: 35
+  strong_trigger_score: 72
+  strong_trigger_priority_floor: 72
+  revenue_acceleration:
+    minimum_current_growth_pct: 15
+    minimum_acceleration_pp: 5
+  high_recall_board_limit: 100
+  enrichment_limit: 20
+  research_review_slots: 2
+  minimum_market_cap_usd: 100000000
+  minimum_avg_dollar_volume_usd: 250000
+  source_max_age_days: 550
+  changed_ticker_lookback_hours: 36
+  changed_ticker_limit: 200
+  global_universe:
+    enabled: true
+    refresh_hours: 24
+    target_min_size: 3000
+    target_max_size: 8000
+    exclude_otc: true
+    include_us_listed_adrs: true
+  evidence:
+    require_numeric_source_span: true
+    semantic_fallback_enabled: false
+    portfolio_safety:
+      max_ticker_pct: 5
+      max_sector_pct: 20
+      max_cluster_pct: 30
+      unknown_global_risk_amount_multiplier: 0.25
+    research_completeness:
+      capital_min_score: 65
+      confidence_min: MEDIUM
+      weakest_link_for_critical_dimensions: true
+    web_enrichment:
+      enabled: true
+      auto_enabled: true
+      auto_discovery_priority_min: 72
+      auto_top_n: 3
+      auto_max_searches: 2
+      auto_max_pages: 4
+      manual_max_searches: 4
+      manual_max_pages: 8
+      timeout_seconds: 10
+      max_runtime_seconds: 45
+      cache_ttl_hours: 24
+      accepted_capital_source_tiers:
+      - TIER_1
+      - TIER_2
+      social_sources_are_hints_only: true
+  global_sec_discovery:
+    enabled: true
+    feed_count: 500
+    page_size: 100
+    max_pages: 5
+    candidate_limit: 100
+    excerpt_chars: 12000
+    forms:
+    - 8-K
+    - 6-K
+    - 10-Q
+    - 10-K
+    - 20-F
+    - 40-F
+  official_documents:
+    enabled: true
+    tickers_per_run: 12
+    max_documents_per_issuer: 12
+    triggered_only: true
+    source_priority:
+    - sec
+    - company_ir
+    - company_newsroom
+  segment:
+    minimum_growth_pct: 30
+    minimum_growth_gap_pp: 20
+    strong_growth_gap_pp: 50
+    material_share_pct: 5
+    tiny_share_pct: 1
+  demand:
+    minimum_growth_pct: 25
+    strong_growth_pct: 60
+    minimum_book_to_bill: 1.1
+  margins:
+    material_change_pp: 2
+  score_weights:
+    business_change: 0.3
+    expectation_change: 0.2
+    leading_demand: 0.15
+    price_divergence: 0.15
+    company_quality: 0.1
+    valuation_context: 0.1
+shared_web_research:
+  enabled: true
+  search_provider: openrouter_with_public_fallback
+  agent_gap_research_enabled: true
+  fetch_provider: requests_public_fetch
+  global_concurrency: 4
+  per_domain_concurrency: 2
+  circuit_breaker_failures: 5
+  cache_ttl_hours: 24
+  mode_budgets:
+    OPPORTUNITY_AUTO:
+      max_searches: 3
+      max_pages: 6
+      timeout_seconds: 18
+      max_runtime_seconds: 50
+      max_research_rounds: 1
+    OPPORTUNITY_MANUAL_DEEP:
+      max_searches: 6
+      max_pages: 10
+      timeout_seconds: 10
+      max_runtime_seconds: 60
+      max_research_rounds: 2
+    CORE_AUTO:
+      max_searches: 2
+      max_pages: 4
+      timeout_seconds: 18
+      max_runtime_seconds: 40
+      max_research_rounds: 1
+    CORE_MANUAL_DEEP:
+      max_searches: 5
+      max_pages: 8
+      timeout_seconds: 10
+      max_runtime_seconds: 50
+      max_research_rounds: 2
+    EVENT_SPEC:
+      max_searches: 3
+      max_pages: 5
+      timeout_seconds: 6
+      max_runtime_seconds: 20
+      max_research_rounds: 1
+    TECHNICAL_SPEC:
+      max_searches: 1
+      max_pages: 2
+      timeout_seconds: 3
+      max_runtime_seconds: 6
+      max_research_rounds: 1
+    GLOBAL_RISK:
+      max_searches: 2
+      max_pages: 4
+      timeout_seconds: 7
+      max_runtime_seconds: 20
+      max_research_rounds: 1
+    EMERGING_DISCOVERY:
+      max_searches: 3
+      max_pages: 6
+      timeout_seconds: 18
+      max_runtime_seconds: 50
+      max_research_rounds: 1
+speculative_v2:
+  enabled: true
+  first_pass_limit: 20
+  first_pass_score_min: 25
+  deep_analysis_limit: 3
+  candidate_score_min: 60
+  max_candle_age_minutes: 20
+  rvol_min_sessions: 3
+  min_rvol: 1.25
+  low_rvol_penalty: 12
+  max_atr_extension: 2.0
+  breakout_confirmation_bars: 2
+  max_breakout_age_bars: 4
+  level_reversal_min_strength: 70
+  level_reversal_countertrend_min_strength: 82
+  level_reversal_lookback_bars: 10
+  level_reversal_confirmation_bars: 2
+  level_reversal_max_age_bars: 7
+  level_reversal_require_15m_hold: true
+  level_reversal_require_directional_rs: true
+  level_reversal_require_vwap_confirmation: true
+  level_reversal_require_15m_directional_confirmation: true
+  level_reversal_require_sweep_for_entry: true
+  level_reversal_min_rvol: 1.5
+  level_reversal_min_local_volume_ratio: 1.15
+  level_reversal_touch_atr: 0.12
+  level_reversal_touch_pct: 0.18
+  level_reversal_countertrend_penalty: 10
+  level_reversal_rejected_penalty: 10
+  level_reversal_reclaimed_penalty: 5
+  level_merge_atr: 0.2
+  level_merge_pct: 0.25
+  level_hourly_lookback_bars: 40
+  allow_statistical_mean_reversion: false
+  mean_reversion_atr: 2.0
+  pullback_tolerance_pct: 1.0
+  min_impulse_pct: 1.0
+  pullback_lookback_bars: 12
+  pullback_confirmation_bars: 4
+  countertrend_regime_penalty: 8
+  correlated_underlying_penalty: 7
+  stop_buffer_atr: 0.15
+  min_stop_pct: 2.5
+  min_stop_atr: 0.5
+  min_rr: 1.4
+  tp1_r: 1.8
+  tp2_r: 2.8
+  setup_types:
+  - MOMENTUM_BREAKOUT
+  - PULLBACK_CONTINUATION
+  - VWAP_RECLAIM
+  - MEAN_REVERSION
+  - OPENING_RANGE_BREAKOUT
+  - LEVEL_REVERSAL
+  horizons:
+    INTRADAY: same session
+    SHORT_SWING: 1-7 days
+speculative_swing:
+  enabled: false
+  version: '1.5'
+  timezone: America/New_York
+  horizon: 3-20 trading days
+  long_only: false
+  auto_short_delivery_enabled: false
+  full_mexc_universe: true
+  scan_lock_stale_hours: 18
+  quote_stage_deadline_seconds: 90
+  post_close_scan:
+    enabled: false
+    time: '18:35'
+  premarket_refresh:
+    enabled: false
+    time: 08:20
+  monitor:
+    enabled: false
+    interval_minutes: 30
+  min_history_bars: 80
+  max_daily_quote_age_minutes: 5760
+  daily_structure_stage_deadline_seconds: 60
+  post_structure_reserve_seconds: 150
+  min_watch_score: 55
+  warm_watch_score: 55
+  catalyst_min_watch_score: 72
+  technical_min_watch_score: 78
+  technical_min_entry_quality: 60
+  technical_only_score_cap: 82
+  technical_only_confidence_cap: 72
+  min_outbound_confidence: 65
+  warm_watch_actionable_confidence_cap: 45
+  swing_context_version: 4
+  analyst_context_max_age_hours: 24
+  analyst_catalyst_max_age_days: 7
+  material_event_lookback_days: 21
+  long_revision_conflict_windows:
+  - '30'
+  - '60'
+  - '90'
+  long_revision_conflict_eps_pct: -1.0
+  long_revision_conflict_min_windows: 2
+  max_context_age_hours: 48
+  require_explicit_event_gate: true
+  web_research_on_material_gap: true
+  elevated_confidence_penalty: 4
+  overheated_confidence_penalty: 8
+  correction_confidence_penalty: 14
+  min_stop_pct: 2.5
+  min_stop_atr: 0.5
+  max_stop_pct: 10.0
+  stop_buffer_atr: 0.25
+  horizon_volatility_lookback_days: 20
+  min_expected_days_to_tp1: 3.0
+  max_expected_days_to_tp1: 20.0
+  min_live_rr_to_tp1: 1.6
+  tp1_r: 2.0
+  tp2_r: 3.5
+  confirmation_bars_1h: 2
+  max_1h_bar_age_minutes: 90
+  max_trigger_extension_pct: 3.0
+  max_trigger_retrace_pct: 3.0
+  require_fresh_event_check: true
+  pre_earnings_review_trading_days: 20
+  pre_earnings_buffer_trading_days: 2
+  watch_expiry_days: 14
+  rearm_cooldown_days: 5
+  agent_batch_size: 2
+  agent_candidate_limit: 8
+  news_classifier_max_calls: 3
+  news_agent_request_timeout_seconds: 30
+  news_agent_max_timeout_failures: 2
+  primary_news_request_timeout_seconds: 4
+  targeted_news_request_timeout_seconds: 6
+  official_event_checks_per_scan: 8
+  official_event_priority_slots: 4
+  news_total_stage_deadline_seconds: 75
+  primary_news_stage_deadline_seconds: 30
+  targeted_news_stage_deadline_seconds: 45
+  news_agent_reserve_seconds: 120
+  agent_request_timeout_seconds: 35
+  agent_max_timeout_failures: 2
+  agent_deadline_seconds: 180
+  final_review_reserve_seconds: 60
+  research_request_timeout_seconds: 20
+  research_timeout_recovery_calls: 1
+  max_final_review_recovery_calls: 1
+  max_scan_seconds: 480
+  manual_max_scan_seconds: 240
+  calendar_refresh_on_scan: true
+  outbound_correlation_threshold: 0.9
+  outbound_correlation_lookback_days: 60
+  warm_watch_send_telegram: true
+  warm_watch_digest_limit: 3
+  send_telegram: true
+  volume_liquidity_policy: INFORMATIONAL_ONLY
+  automatic_trades: 0
+freshness_guard:
+  enabled: true
+  fail_closed_modes:
+  - speculative
+  max_checked_age_minutes:
+    core: 720
+    opportunity: 240
+    speculative: 20
+  speculative_premarket_max_market_age_minutes: 1080
+  source_health_warning_minutes: 90
+  official_event_max_age_hours: 72
+sec_companyfacts:
+  enabled: true
+  refresh_hours: 24
+  max_tickers_per_routine: 12
+  accepted_forms:
+  - 10-Q
+  - 10-K
+  - 6-K
+  - 20-F
+  - 40-F
+  history_periods: 16
+  use_in_research_context: true
+  use_in_valuation_context: true
+agent_system:
+  enabled: true
+  operating_mode: ultra_budget
+  save_raw_llm_responses: true
+  fail_open_to_rules: true
+  max_repair_attempts: 1
+  operating_mode_candidate_limits:
+    ultra_budget: 9
+    normal: 15
+    heavy: 30
+  active_agents:
+    news_event_classifier: true
+    discovery_scout: true
+    emerging_discovery_analyst: true
+    emerging_theme_mapper: true
+    emerging_business_analyst: true
+    research_agent: true
+    signal_review_agent: true
+    portfolio_copilot: true
+    calibration_agent: false
+    core_thesis_monitor: false
+    core_allocation_review: false
+    core_portfolio_steward: false
+    core_ig_qs_assessment: true
+    opportunity_catalyst_valuation: true
+    opportunity_timing: true
+    speculative_catalyst_validator: false
+    speculative_position_monitor: false
+    speculative_post_mortem: false
+    opportunity_quality_auditor: true
+    emerging_discovery_quality_auditor: true
+    momentum_quality_auditor: false
+    swing_quality_auditor: false
+    core_quality_auditor: true
+    system_improvement_coordinator: true
+  daily_agent_limits:
+    news_event_classifier: 0
+    discovery_scout: 0
+    emerging_discovery_analyst: 0
+    emerging_theme_mapper: 0
+    emerging_business_analyst: 0
+    research_agent: 0
+    signal_review_agent: 0
+    speculative_catalyst_validator: 0
+    portfolio_copilot: 30
+    core_allocation_review: 9
+    core_portfolio_steward: 4
+    core_ig_qs_assessment: 0
+    opportunity_catalyst_valuation: 18
+    opportunity_timing: 18
+    speculative_position_monitor: 6
+    speculative_post_mortem: 9
+    opportunity_quality_auditor: 0
+    emerging_discovery_quality_auditor: 0
+    momentum_quality_auditor: 0
+    swing_quality_auditor: 0
+    core_quality_auditor: 0
+    system_improvement_coordinator: 0
+  weekly_agent_budget_usd:
+    calibration_agent: 0.9
+  cache_ttl_hours:
+    news_event_classifier: 24
+    discovery_scout: 2
+    emerging_discovery_analyst: 12
+    emerging_theme_mapper: 72
+    emerging_business_analyst: 12
+    research_agent: 24
+    speculative_catalyst_validator: 6
+    signal_review_agent: 6
+    core_thesis_monitor: 168
+    core_allocation_review: 168
+    core_portfolio_steward: 6
+    core_ig_qs_assessment: 24
+    opportunity_catalyst_valuation: 12
+    opportunity_timing: 12
+    speculative_position_monitor: 24
+  news_classifier_batch_size: 8
+  discovery_scout:
+    max_input_candidates_per_run: 24
+    batch_size: 6
+    max_payload_chars: 18000
+    max_calls_per_run: 2
+    shortlist_limit: 6
+    min_deterministic_score: 25
+    min_research_score: 45
+    min_research_priority: 60
+    min_research_confidence: 55
+    max_news_age_minutes: 1080
+    candidate_ttl_hours: 18
+    allowed_source_tiers:
+    - official
+    - trusted
+    - secondary
+    speculative_shortlist_bonus_points: 10
+  research_agent:
+    max_payload_chars: 18000
+    max_tokens: 3200
+  speculative_catalyst_precheck:
+    enabled: true
+    reject_when_all_classified_items_weak: true
+    reject_already_priced_in_without_new_evidence: true
+  scheduled_jobs:
+    timezone: America/New_York
+    speculative_position_monitor:
+      enabled: true
+      time: '16:15'
+    core_portfolio_steward:
+      enabled: true
+      time: '16:45'
+      send_telegram: true
+    weekly_agents:
+      enabled: true
+      day: fri
+      time: '16:30'
+quality_oversight:
+  enabled: true
+  shadow_mode: false
+  send_telegram: true
+  send_critical_integrity_in_shadow: true
+  collector_lookback_days: 30
+  historical_audit_days: 14
+  coordinator_lookback_days: 14
+  coordinator_min_reports: 2
+  coordinator_max_reports: 10
+  coordinator_max_payload_chars: 14000
+  core_ig_qs_lookback_hours: 72
+  min_filter_calibration_sample: 20
+  max_payload_chars: 28000
+  agent_names:
+  - opportunity_quality_auditor
+  - emerging_discovery_quality_auditor
+  - momentum_quality_auditor
+  - swing_quality_auditor
+  - core_quality_auditor
+  - system_improvement_coordinator
+  budget:
+    enabled: true
+    daily_budget_usd: 0.3
+    weekly_budget_usd: 1.6
+    monthly_budget_usd: 6.0
+    max_calls_per_day: 24
+    max_calls_per_week: 110
+    max_calls_per_run: 6
+    max_calls_per_batch: 2
+    max_prompt_tokens_per_call: 14000
+    max_completion_tokens_per_call: 4500
+    primary_budget_reserve_pct: 80
+    warning_pct: 70
+    conservation_pct: 85
+    hard_stop_pct: 100
+  llm:
+    auditor_max_tokens: 3000
+    core_auditor_max_tokens: 2800
+    coordinator_max_tokens: 1800
+    timeout_seconds: 75
+    timeout_seconds_by_mode:
+      opportunity: 90
+      swing: 90
+    max_tokens_by_mode:
+      opportunity: 3200
+      swing: 3000
+      emerging: 4200
+    recovery_attempt_enabled: true
+    recovery_timeout_seconds: 90
+    recovery_max_tokens: 2800
+  modes:
+    momentum:
+      min_new_cases: 8
+      min_terminal_cases: 3
+      max_wait_hours: 24
+      max_cases_per_report: 36
+    swing:
+      min_new_cases: 6
+      min_terminal_cases: 2
+      max_wait_hours: 36
+      max_cases_per_report: 32
+    opportunity:
+      min_new_cases: 4
+      min_terminal_cases: 2
+      max_wait_hours: 48
+      max_cases_per_report: 28
+    core:
+      min_new_cases: 3
+      min_terminal_cases: 0
+      max_wait_hours: 120
+      max_cases_per_report: 24
+    emerging:
+      min_new_cases: 3
+      min_terminal_cases: 1
+      max_wait_hours: 120
+      max_cases_per_report: 2
+      normal_batches_per_run: 15
+      catchup_batches_per_run: 18
+      catchup_pending_threshold: 40
+      fresh_batches_per_run: 1
+  schedules:
+    timezone: America/New_York
+    collector:
+      enabled: true
+      time: '20:00'
+      days: mon-fri
+      run_historical_audit: true
+    opportunity:
+      enabled: true
+      time: '20:10'
+      days: mon-fri
+    momentum:
+      enabled: false
+      time: '20:20'
+      days: mon-fri
+    swing:
+      enabled: false
+      time: '20:30'
+      days: mon-fri
+    core:
+      enabled: true
+      time: '20:40'
+      days: mon-fri
+    emerging:
+      enabled: true
+      time: '20:50'
+      times:
+      - 06:50
+      - '12:50'
+      - '20:50'
+      days: mon-fri
+    coordinator:
+      enabled: true
+      day: sat
+      time: '11:30'
+llm_router:
+  provider: openrouter
+  enabled: true
+  router_version: 1
+  request_timeout_seconds: 45
+  independent_review:
+    enabled: true
+    low_confidence_threshold: 45
+    warning_rate_pct: 5.0
+    minimum_calls_for_warning: 10
+    distribution_shift_warning_pct: 20.0
+  shadow:
+    enabled: false
+    tiers: []
+  reasoning:
+    routine:
+      enabled: false
+      exclude: true
+    analyst:
+      enabled: true
+      effort: medium
+      exclude: true
+    review:
+      enabled: true
+      effort: medium
+      exclude: true
+llm_budget:
+  enabled: true
+  monthly_budget_usd: 45.0
+  rolling_window_hours: 24
+  rolling_budget_usd: 3.0
+  daily_budget_usd: 3.0
+  warning_daily_usd: 2.4
+  warning_monthly_usd: 36.0
+  hard_stop_on_exceeded: true
+  allow_rule_based_fallback: true
+  max_prompt_tokens_per_call: 30000
+  max_completion_tokens_per_call: 2000
+  max_completion_tokens_by_task:
+    financial_research_synthesis: 3200
+    core_portfolio_coordination: 6000
+    core_ig_qs_assessment: 4200
+    opportunity_catalyst_valuation: 2400
+    opportunity_timing_analysis: 1600
+    trade_signal_review: 2400
+    quality_audit: 4500
+    emerging_theme_causal_analysis: 3200
+    emerging_business_thesis: 3200
+  max_calls_per_routine: 42
+  reservation_ttl_minutes: 30
+  reservation_safety_multiplier: 2.25
+  max_copilot_calls_per_day: 30
+  review_daily_budget_usd: 0.25
+  review_monthly_budget_usd: 5.0
+  bucket_budgets_usd:
+    event_trigger: 0.8
+    scheduled_research: 0.8
+    scheduled_core: 0.8
+    scheduled_momentum: 0.7
+    emerging_discovery: 1.1
+    quality_oversight: 0.3
+    manual: 0.8
+  bucket_enforcement_started_at: '2026-09-22T19:25:31'
+ai_reasoning:
+  enabled: false
+  provider: file_handoff
+  require_structured_json: true
+  fallback_to_rules: true
+  hard_gates_override_model: true
+  store_prompt_files: true
+  store_response_files: true
+  max_candidates_per_lane: 5
+  include_news_summary: true
+  include_portfolio_context: true
+  file_handoff:
+    enabled: true
+    base_dir: data/routine_llm
+    wait_for_response_seconds: 0
+    accept_latest_response_minutes: 90
+    auto_apply_previous_response: true
+    auto_apply_before_new_run: true
+    max_response_age_minutes: 90
+    send_on_auto_apply: false
+    dry_run_auto_apply: true
+global_market_risk:
+  enabled: true
+  missing_snapshot_policy:
+    state: GLOBAL_RISK_UNKNOWN
+    core_dca_multiplier: 0.5
+    opportunity_size_multiplier: 0.25
+    speculative_size_multiplier: 0.0
+    new_speculative_entries: BLOCKED
+    breakout_entries: BLOCKED
+    minimum_cash_reserve_pct: 10
+  send_telegram: true
+  timezone: Europe/Warsaw
+  calendars:
+    europe: XWAR
+    us: XNYS
+  schedule:
+    morning:
+      enabled: true
+      time: 08:15
+    pre_us:
+      enabled: true
+      time: '14:45'
+      send_only_on_change: false
+    shock_monitor:
+      enabled: true
+      interval_minutes: 30
+      active_start: 07:00
+      active_end: '22:00'
+  thresholds:
+    normal_max: 24
+    elevated_max: 39
+    overheated_max: 54
+    correction_risk_max: 69
+    crisis_watch_max: 84
+  hysteresis:
+    upgrade_confirmations: 2
+    recovery_confirmations: 3
+    strong_shock_score_change: 12
+    minimum_regime_dwell_hours: 4
+  data_quality:
+    market_max_age_hours: 36
+    daily_macro_max_age_days: 5
+    weekly_macro_max_age_days: 14
+    monthly_macro_max_age_days: 45
+    max_missing_critical_blocks: 2
+    degraded_fallback_regime: ELEVATED
+  weights:
+    valuation: 0.1
+    credit: 0.16
+    rates_liquidity: 0.11
+    volatility: 0.13
+    breadth: 0.11
+    trend_momentum: 0.11
+    macro_growth: 0.1
+    inflation_commodities: 0.07
+    global_markets: 0.05
+    positioning_concentration: 0.03
+    portfolio_vulnerability: 0.03
+  structural_weights:
+    valuation: 0.65
+    positioning_concentration: 0.2
+    portfolio_vulnerability: 0.15
+  tactical_weights:
+    credit: 0.24
+    rates_liquidity: 0.15
+    volatility: 0.2
+    breadth: 0.1
+    trend_momentum: 0.1
+    macro_growth: 0.1
+    inflation_commodities: 0.06
+    global_markets: 0.05
+  policy:
+    NORMAL:
+      core_dca_multiplier: 1.0
+      opportunity_size_multiplier: 1.0
+      speculative_size_multiplier: 1.0
+      new_speculative_entries: ALLOWED
+      breakout_entries: ALLOWED
+      minimum_cash_reserve_pct: 10
+      manual_review_required: true
+    ELEVATED:
+      core_dca_multiplier: 1.0
+      opportunity_size_multiplier: 1.0
+      speculative_size_multiplier: 1.0
+      new_speculative_entries: ALLOWED
+      breakout_entries: SELECTIVE
+      minimum_cash_reserve_pct: 10
+      manual_review_required: true
+    OVERHEATED:
+      core_dca_multiplier: 1.0
+      opportunity_size_multiplier: 1.0
+      speculative_size_multiplier: 1.0
+      new_speculative_entries: SELECTIVE
+      breakout_entries: DO_NOT_CHASE
+      minimum_cash_reserve_pct: 12
+      manual_review_required: true
+    CORRECTION_RISK:
+      core_dca_multiplier: 0.75
+      opportunity_size_multiplier: 0.6
+      speculative_size_multiplier: 0.5
+      new_speculative_entries: RESTRICTED
+      breakout_entries: BLOCKED_UNLESS_EXCEPTIONAL
+      minimum_cash_reserve_pct: 20
+      manual_review_required: true
+    CRISIS_WATCH:
+      core_dca_multiplier: 0.5
+      opportunity_size_multiplier: 0.25
+      speculative_size_multiplier: 0.0
+      new_speculative_entries: BLOCKED
+      breakout_entries: BLOCKED
+      minimum_cash_reserve_pct: 25
+      manual_review_required: true
+    CRISIS:
+      core_dca_multiplier: 0.0
+      opportunity_size_multiplier: 0.0
+      speculative_size_multiplier: 0.0
+      new_speculative_entries: BLOCKED
+      breakout_entries: BLOCKED
+      minimum_cash_reserve_pct: 30
+      manual_review_required: true
+  alerts:
+    score_jump_threshold: 10
+    vix_1d_shock_pct: 20
+    move_1d_shock_pct: 12
+    oil_1d_shock_pct: 7
+    major_index_1d_drop_pct: -3
+    credit_5d_widening_bps: 50
+    cooldown_minutes: 180
+  llm:
+    enabled: true
+    trigger_regimes:
+    - CORRECTION_RISK
+    - CRISIS_WATCH
+    - CRISIS
+    max_calls_per_day: 6
+    cooldown_minutes: 360
+    review_ttl_hours: 12
+    minimum_score_change_for_repeat: 5
+    max_tokens: 2000

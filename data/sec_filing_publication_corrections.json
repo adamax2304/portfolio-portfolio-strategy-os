@@ -1,0 +1,31 @@
+{
+  "schema_version": "SEC-FILING-PUBLICATION-CORRECTIONS-v1",
+  "records": [
+    {
+      "ticker": "PIPR",
+      "issuer_id": "CIK:0001230245",
+      "accession": "0001230245-26-000032",
+      "period_end": "2026-06-30",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1230245/000123024526000032/pipr-20260630.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1230245/000123024526000032/0001230245-26-000032-index.htm",
+      "filed_at": "2026-08-05T23:59:59+00:00",
+      "accepted_at": "2026-08-05T23:59:59+00:00",
+      "verified_at": "2026-10-13T17:42:50+00:00",
+      "verification_source": "SEC EDGAR filing detail page; accession 0001230245-26-000032",
+      "stored_timestamp_issue": "Cached SEC filing has no filing-index metadata. SEC detail confirms filing date 2026-08-05; end-of-day UTC is used as a conservative day-level availability cutoff because the displayed accepted time timezone was not established. This correction is prospective and does not rewrite the original row."
+    },
+    {
+      "ticker": "BWXT",
+      "issuer_id": "CIK:0001486957",
+      "accession": "0001486957-26-000042",
+      "period_end": "2026-06-30",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000042/bwxt_63026x10qdocument.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000042/0001486957-26-000042-index.htm",
+      "filed_at": "2026-08-03T00:00:00+00:00",
+      "accepted_at": "2026-08-03T23:59:59+00:00",
+      "verified_at": "2026-10-13T17:35:00+00:00",
+      "verification_source": "SEC EDGAR filing detail page; accession 0001486957-26-000042",
+      "stored_timestamp_issue": "Cached document publication_timestamp incorrectly equals the 2026-06-30 reporting period end. SEC detail confirms filing date 2026-08-03; end-of-day UTC is used as a conservative day-level availability cutoff because the displayed accepted time timezone was not established. Original row is preserved; this separate verified correction is used only prospectively after verified_at."
+    }
+  ]
+}

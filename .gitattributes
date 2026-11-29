@@ -1,0 +1,2 @@
+# Preserve the exact release bytes so GitHub and USB checksums agree.
+* -text

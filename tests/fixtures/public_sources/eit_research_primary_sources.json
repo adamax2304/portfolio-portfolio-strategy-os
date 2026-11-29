@@ -1,0 +1,24 @@
+{
+  "FIGR": {
+    "issuer_id": "CIK:0002064124",
+    "retrieved_not_before": "2026-10-12T21:13:00+00:00",
+    "observations": [
+      {"kind": "REPORTED_REVENUE", "period": "Q2_2026", "value_usd": 225588000, "comparison_usd": 106077000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/2064124/000206412426000031/ex991-pressrelease2q26.htm", "note": "Total net revenue, not adjusted net revenue."},
+      {"kind": "OPERATING_DEMAND", "metric": "consumer_loan_marketplace_volume", "period": "Q2_2026", "value_usd": 4259000000, "comparison_usd": 1838000000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/2064124/000206412426000031/ex991-pressrelease2q26.htm", "note": "Marketplace volume is not revenue; Figure Connect supplied $2.773B."},
+      {"kind": "REPORTED_CASH_FLOW", "metric": "operating_cash_flow", "period": "H1_2026", "value_usd": -72969000, "published_at": "2026-08-14", "source": "https://www.sec.gov/Archives/edgar/data/2064124/000162828026057061/figr-20260630.htm", "note": "Six-month cash flow; not a standalone Q2 result."},
+      {"kind": "BALANCE_SHEET", "period": "2026-06-30", "cash_usd": 1437511000, "total_debt_usd": 962995000, "published_at": "2026-08-14", "source": "https://www.sec.gov/Archives/edgar/data/2064124/000162828026057061/figr-20260630.htm", "note": "Lending-platform debt includes loan-funding liabilities; unrestricted cash is not equivalent to surplus distributable cash."},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "consumer_loan_marketplace_volume", "period": "Q3_2026", "low": 4800000000, "high": 5200000000, "basis": "OPERATING_VOLUME_NOT_REVENUE_OR_CONSENSUS", "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/2064124/000206412426000031/ex991-pressrelease2q26.htm"}
+    ]
+  },
+  "LUNR": {
+    "issuer_id": "CIK:0001844452",
+    "retrieved_not_before": "2026-10-12T21:13:00+00:00",
+    "observations": [
+      {"kind": "ACQUISITION_GROWTH_BRIDGE", "period": "H1_2026", "reported_revenue_increase_usd": 280100000, "lanteris_contribution_usd": 308300000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm", "note": "Acquired contribution exceeded reported increase; not evidence of organic acceleration."},
+      {"kind": "BACKLOG_QUALITY", "period": "2026-06-30", "contracted_backlog_usd": 1760000000, "remaining_performance_obligations_usd": 814700000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm", "note": "Contracted backlog and accounting RPO are different; do not treat all backlog as funded near-term revenue."},
+      {"kind": "REPORTED_CASH_FLOW", "metric": "free_cash_flow", "period": "H1_2026", "value_usd": -145819000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm", "note": "Operating cash flow -$111.878M less $33.941M property/equipment purchases."},
+      {"kind": "BALANCE_SHEET", "period": "2026-06-30", "cash_usd": 367400000, "convertible_principal_usd": 345000000, "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm", "note": "Cash was supported by equity issuance; dilution and project execution remain material."},
+      {"kind": "MANAGEMENT_GUIDANCE", "metric": "revenue", "period": "FY2026", "low": 900000000, "high": 1000000000, "basis": "COMPANY_OUTLOOK_NOT_CONSENSUS", "published_at": "2026-08-13", "source": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm"}
+    ]
+  }
+}

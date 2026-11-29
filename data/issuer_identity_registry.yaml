@@ -1,0 +1,471 @@
+version: "1.1"
+updated_at: "2026-09-20T00:00:00+00:00"
+
+# Source-backed identity claims.  This is reference data consumed by the
+# generic issuer resolver, not investment logic and not a ticker scoring list.
+issuers:
+  - issuer_id: "CIK:0000929869"
+    legal_name: "RELX PLC"
+    common_name: "RELX"
+    country: "United Kingdom"
+    domicile: "United Kingdom"
+    cik: "929869"
+    isin_family: ["GB00B2B0DG97"]
+    official_domain: "relx.com"
+    official_ir_domain: "relx.com"
+    identity_confidence: HIGH
+    business_description: "Global provider of information-based analytics and decision tools for professional and business customers."
+    classification_source_url: "https://www.relx.com/investors"
+    securities:
+      - ticker: RELX
+        exchange: NYSE
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ADR
+        cusip: "759530108"
+        depositary: "Citibank N.A."
+        ordinary_shares_per_adr: 1.0
+        ratio_confidence: HIGH
+        underlying_ticker: REL.L
+        underlying_isin: "GB00B2B0DG97"
+        primary_listing: false
+        user_accessible: true
+        source_url: "https://www.relx.com/investors/shareholder-information/relx-plc-adr-shareholders"
+        source_tier: TIER_1
+      - ticker: REL.L
+        exchange: LSE
+        country: GB
+        currency: GBP
+        security_type: equity
+        listing_type: ORDINARY
+        isin: "GB00B2B0DG97"
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://www.sec.gov/Archives/edgar/data/929869/000110465926017277/relx-20251231x20f.htm"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001373715"
+    legal_name: "ServiceNow, Inc."
+    common_name: "ServiceNow"
+    country: "United States"
+    domicile: "United States"
+    cik: "1373715"
+    official_domain: "servicenow.com"
+    official_ir_domain: "investor.servicenow.com"
+    identity_confidence: HIGH
+    business_description: "Enterprise cloud platform that connects digital workflows across people, processes, data, and devices."
+    classification_source_url: "https://investor.servicenow.com/overview/default.aspx"
+    securities:
+      - ticker: NOW
+        exchange: NYSE
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://www.sec.gov/Archives/edgar/data/1373715/"
+        source_tier: TIER_1
+
+  - issuer_id: "ISIN:NL0000395903"
+    legal_name: "Wolters Kluwer N.V."
+    common_name: "Wolters Kluwer"
+    country: "Netherlands"
+    domicile: "Netherlands"
+    isin_family: ["NL0000395903"]
+    official_domain: "wolterskluwer.com"
+    official_ir_domain: "wolterskluwer.com"
+    identity_confidence: HIGH
+    business_description: "Professional information, software solutions, and services for health, tax, accounting, finance, compliance, legal, and regulatory workflows."
+    classification_source_url: "https://www.wolterskluwer.com/en/investors"
+    securities:
+      - ticker: WTKWY
+        exchange: OTC
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ADR
+        isin: "US9778742059"
+        cusip: "977874205"
+        depositary: "Deutsche Bank Trust Company Americas"
+        ordinary_shares_per_adr: 1.0
+        ratio_confidence: HIGH
+        underlying_ticker: WKL.AS
+        underlying_isin: "NL0000395903"
+        primary_listing: false
+        user_accessible: true
+        source_url: "https://www.wolterskluwer.com/en/investors/equity-and-debt-information/adrs"
+        source_tier: TIER_1
+      - ticker: WKL.AS
+        exchange: EURONEXT_AMSTERDAM
+        country: NL
+        currency: EUR
+        security_type: equity
+        listing_type: ORDINARY
+        isin: "NL0000395903"
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://www.wolterskluwer.com/en/investors/equity-and-debt-information/ordinary-shares"
+        source_tier: TIER_1
+
+  - issuer_id: "ISIN:FR0014003TT8"
+    legal_name: "Dassault Systemes SE"
+    common_name: "Dassault Systemes"
+    country: "France"
+    domicile: "France"
+    isin_family: ["FR0014003TT8", "FR0000130650"]
+    official_domain: "3ds.com"
+    official_ir_domain: "investor.3ds.com"
+    identity_confidence: HIGH
+    business_description: "Engineering and life-sciences software for product design, simulation, manufacturing, lifecycle management, and virtual twins."
+    classification_source_url: "https://investor.3ds.com/"
+    securities:
+      - ticker: DASTY
+        exchange: OTC
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ADR
+        isin: "US2375451083"
+        cusip: "237545108"
+        depositary: "JPMorgan Chase Bank, N.A."
+        ordinary_shares_per_adr: 1.0
+        ratio_confidence: MEDIUM
+        underlying_ticker: DSY.PA
+        underlying_isin: "FR0000130650"
+        primary_listing: false
+        user_accessible: true
+        source_url: "https://www.adrbny.com/content/adr/us/en/directory/dr-details/_jcr_content/root/drDetailsComponent.overview.overview.237545108.html"
+        source_tier: TIER_1
+      - ticker: DSY.PA
+        exchange: EURONEXT_PARIS
+        country: FR
+        currency: EUR
+        security_type: equity
+        listing_type: ORDINARY
+        isin: "FR0014003TT8"
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://investor.3ds.com/news-releases/news-release-details/dassault-systemes-declaration-number-outstanding-shares-and-85"
+        source_tier: TIER_1
+
+  - issuer_id: "ISIN:FR0000125338"
+    legal_name: "Capgemini SE"
+    common_name: "Capgemini"
+    country: "France"
+    domicile: "France"
+    isin_family: ["FR0000125338"]
+    official_domain: "capgemini.com"
+    official_ir_domain: "investors.capgemini.com"
+    identity_confidence: HIGH
+    business_description: "Consulting, technology services, engineering, cloud, data, and business transformation services."
+    classification_source_url: "https://investors.capgemini.com/en/"
+    securities:
+      - ticker: CGEMY
+        exchange: OTC
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ADR
+        isin: "US13961R1005"
+        cusip: "13961R100"
+        depositary: "Unsponsored depositary receipt program"
+        ordinary_shares_per_adr: 0.2
+        ratio_notation: "1 ordinary : 5 ADR"
+        ratio_confidence: HIGH
+        underlying_ticker: CAP.PA
+        underlying_isin: "FR0000125338"
+        primary_listing: false
+        user_accessible: true
+        source_url: "https://depositaryreceipts.citi.com/adr/guides/pgm_dispabook.aspx?cusip=13961R100&pageId=15&subpageID=111"
+        source_tier: TIER_1
+      - ticker: CAP.PA
+        exchange: EURONEXT_PARIS
+        country: FR
+        currency: EUR
+        security_type: equity
+        listing_type: ORDINARY
+        isin: "FR0000125338"
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://investors.capgemini.com/en/capital-structure/"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001000184"
+    legal_name: "SAP SE"
+    common_name: "SAP"
+    country: "Germany"
+    domicile: "Germany"
+    cik: "1000184"
+    isin_family: ["DE0007164600"]
+    official_domain: "sap.com"
+    official_ir_domain: "sap.com"
+    identity_confidence: HIGH
+    business_description: "Enterprise application and cloud software spanning finance, supply chain, human capital, procurement, data, and business workflows."
+    classification_source_url: "https://www.sap.com/investors/en/stock/basic-data.html"
+    securities:
+      - ticker: SAP
+        exchange: NYSE
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ADR
+        isin: "US8030542042"
+        cusip: "803054204"
+        depositary: "Deutsche Bank Trust Company Americas"
+        ordinary_shares_per_adr: 1.0
+        ratio_confidence: HIGH
+        underlying_ticker: SAP.DE
+        underlying_isin: "DE0007164600"
+        primary_listing: false
+        user_accessible: true
+        source_url: "https://www.sap.com/investors/en/stock/adr.html"
+        source_tier: TIER_1
+      - ticker: SAP.DE
+        exchange: XETRA
+        country: DE
+        currency: EUR
+        security_type: equity
+        listing_type: ORDINARY
+        isin: "DE0007164600"
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://www.sap.com/investors/en/stock/basic-data.html"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001819994"
+    legal_name: "Rocket Lab Corporation"
+    common_name: "Rocket Lab"
+    country: "United States"
+    domicile: "United States"
+    cik: "1819994"
+    official_domain: "rocketlabcorp.com"
+    official_ir_domain: "investors.rocketlabcorp.com"
+    identity_confidence: HIGH
+    business_description: "An end-to-end space and aerospace company providing launch services, spacecraft design and manufacturing, satellite components, flight software, and space systems for commercial, civil, and defense markets."
+    classification_source_url: "https://rocketlabcorp.com/about/about-us/"
+    securities:
+      - ticker: RKLB
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://investors.rocketlabcorp.com/"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001075124"
+    legal_name: "Thomson Reuters Corporation"
+    common_name: "Thomson Reuters"
+    country: "Canada"
+    domicile: "Canada"
+    cik: "1075124"
+    official_domain: "thomsonreuters.com"
+    official_ir_domain: "ir.thomsonreuters.com"
+    identity_confidence: HIGH
+    business_description: "A provider of business information services, including specialized information-enabled software and tools for legal, tax, accounting, and compliance professionals, plus Reuters news."
+    classification_source_url: "https://ir.thomsonreuters.com/"
+    securities:
+      - ticker: TRI
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: false
+        user_accessible: true
+        underlying_ticker: TRI.TO
+        source_url: "https://ir.thomsonreuters.com/"
+        source_tier: TIER_1
+      - ticker: TRI.TO
+        exchange: TSX
+        country: CA
+        currency: CAD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://ir.thomsonreuters.com/"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0000086312"
+    legal_name: "The Travelers Companies, Inc."
+    common_name: "Travelers"
+    country: "United States"
+    domicile: "United States"
+    cik: "86312"
+    official_domain: "travelers.com"
+    official_ir_domain: "investor.travelers.com"
+    identity_confidence: HIGH
+    business_description: "A provider of property and casualty insurance for auto, home, and business, distributed primarily through independent agents and brokers."
+    classification_source_url: "https://investor.travelers.com/home/default.aspx"
+    securities:
+      - ticker: TRV
+        exchange: NYSE
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://investor.travelers.com/home/default.aspx"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001065088"
+    legal_name: "eBay Inc."
+    common_name: "eBay"
+    country: "United States"
+    domicile: "United States"
+    cik: "1065088"
+    official_domain: "ebayinc.com"
+    official_ir_domain: "investors.ebayinc.com"
+    identity_confidence: HIGH
+    business_description: "A global commerce company whose technology connects buyers and sellers through online marketplace platforms and mobile applications."
+    classification_source_url: "https://investors.ebayinc.com/fast-facts/default.aspx"
+    securities:
+      - ticker: EBAY
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://investors.ebayinc.com/fast-facts/default.aspx"
+        source_tier: TIER_1
+
+  - issuer_id: "CIK:0001324424"
+    legal_name: "Expedia Group, Inc."
+    common_name: "Expedia Group"
+    country: "United States"
+    domicile: "United States"
+    cik: "1324424"
+    official_domain: "expediagroup.com"
+    official_ir_domain: "ir.expediagroup.com"
+    identity_confidence: HIGH
+    business_description: "A global online travel marketplace that uses platform and technology capabilities across travel brands to connect travelers and partners and deliver travel experiences."
+    classification_source_url: "https://ir.expediagroup.com/investors-overview/default.aspx"
+    securities:
+      - ticker: EXPE
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: equity
+        listing_type: ORDINARY
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://ir.expediagroup.com/investors-overview/default.aspx"
+        source_tier: TIER_1
+
+  - issuer_id: "NAME:1e7c9e230bf3f362"
+    legal_name: "First Trust Nasdaq Clean Edge Smart Grid Infrastructure Index Fund"
+    common_name: "First Trust GRID ETF"
+    country: "United States"
+    domicile: "United States"
+    official_domain: "ftportfolios.com"
+    official_ir_domain: "ftportfolios.com"
+    identity_confidence: HIGH
+    business_description: "Exchange-traded fund designed to provide exposure to companies involved in the electric grid, grid infrastructure and smart-grid technologies."
+    classification_source_url: "https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=GRID"
+    securities:
+      - ticker: GRID
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: etf
+        listing_type: FUND
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=GRID"
+        source_tier: TIER_1
+
+  - issuer_id: "NAME:fe02918adbc22b44"
+    legal_name: "Global X U.S. Electrification ETF"
+    common_name: "Global X ZAP ETF"
+    country: "United States"
+    domicile: "United States"
+    official_domain: "globalxetfs.com"
+    official_ir_domain: "globalxetfs.com"
+    identity_confidence: HIGH
+    business_description: "Exchange-traded fund focused on companies that enable electrification through generation, grid equipment, power management and related infrastructure."
+    classification_source_url: "https://www.globalxetfs.com/funds/zap"
+    securities:
+      - ticker: ZAP
+        exchange: NASDAQ
+        country: US
+        currency: USD
+        security_type: etf
+        listing_type: FUND
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://www.globalxetfs.com/funds/zap"
+        source_tier: TIER_1
+
+  - issuer_id: "NAME:1726ab165d069c71"
+    legal_name: "Global X Uranium ETF"
+    common_name: "Global X URA ETF"
+    country: "United States"
+    domicile: "United States"
+    official_domain: "globalxetfs.com"
+    official_ir_domain: "globalxetfs.com"
+    identity_confidence: HIGH
+    business_description: "Exchange-traded fund providing exposure to companies across the uranium mining and nuclear fuel-cycle ecosystem."
+    classification_source_url: "https://www.globalxetfs.com/funds/URA"
+    securities:
+      - ticker: URA
+        exchange: NYSE_ARCA
+        country: US
+        currency: USD
+        security_type: etf
+        listing_type: FUND
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://www.globalxetfs.com/funds/URA"
+        source_tier: TIER_1
+
+  - issuer_id: "NAME:fa961629df960dba"
+    legal_name: "Invesco Solar ETF"
+    common_name: "Invesco TAN ETF"
+    country: "United States"
+    domicile: "United States"
+    official_domain: "invesco.com"
+    official_ir_domain: "invesco.com"
+    identity_confidence: HIGH
+    business_description: "Exchange-traded fund that provides exposure to companies operating across the solar energy industry and value chain."
+    classification_source_url: "https://www.invesco.com/us-rest/contentdetail?contentId=025d7c23dbd92610VgnVCM1000006e36b50aRCRD"
+    securities:
+      - ticker: TAN
+        exchange: NYSE_ARCA
+        country: US
+        currency: USD
+        security_type: etf
+        listing_type: FUND
+        primary_listing: true
+        user_accessible: true
+        source_url: "https://www.invesco.com/us-rest/contentdetail?contentId=025d7c23dbd92610VgnVCM1000006e36b50aRCRD"
+        source_tier: TIER_1
+
+  - issuer_id: "NAME:290036076dfa01b1"
+    legal_name: "Global X U.S. Infrastructure Development ETF"
+    common_name: "Global X PAVE ETF"
+    country: "United States"
+    domicile: "United States"
+    official_domain: "globalxetfs.com"
+    official_ir_domain: "globalxetfs.com"
+    identity_confidence: HIGH
+    business_description: "Exchange-traded fund providing broad exposure to U.S. infrastructure development, including industrials, materials and related infrastructure companies."
+    classification_source_url: "https://www.globalxetfs.com/funds/pave"
+    securities:
+      - ticker: PAVE
+        exchange: CBOE
+        country: US
+        currency: USD
+        security_type: etf
+        listing_type: FUND
+        primary_listing: true
+        user_accessible: false
+        source_url: "https://www.globalxetfs.com/funds/pave"
+        source_tier: TIER_1

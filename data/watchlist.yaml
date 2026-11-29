@@ -1,0 +1,94 @@
+# Watchlist per sector (ТЗ §6). Static seed; /watch and /unwatch add dynamic items to the DB.
+# EM tickers: US-listed ADR/ETF ONLY (keeps everything on the free yfinance pipeline).
+
+watchlist:
+  healthcare_medtech_pharma:
+    etfs: [XLV, VHT]
+    stocks: [MDT, TMO, ABT, DHR, SYK, ISRG, LLY, NVO]
+  energy_nuclear_grid_datacenters:
+    etfs: [GRID, ZAP, URA, TAN, URNM, PAVE]
+    stocks: [CCJ, CEG, VST, ETN, ABBNY, PWR, GEV, VRT, DUK, ETR, SBGSY, SMEGF, HPS-A.TO, MOD, BWXT]
+    monitoring: [ETN, PWR, SBGSY, SMEGF, VRT, HPS-A.TO, MOD, BWXT]
+  defense_aerospace:
+    etfs: [ITA, XAR]
+    stocks: [LMT, RTX, NOC, GD, BAESY, LHX, TDG, HII, PLTR]
+  ai_semiconductors:
+    etfs: [SMH, SOXX, SOXQ]
+    stocks: [NVDA, ASML, TSM, AMKR, AVGO, AMD, MU, AMAT, LRCX, MRVL, INTC, LITE, COHR, FN, KLAC]
+    monitoring: [ASML, NVDA, AVGO, AMD, MU, AMAT, LRCX, MRVL, INTC, SOXX, LITE, COHR, FN, KLAC]
+    note: "TSM also appears in emerging_markets — do not double-count weight."
+  cybersecurity:
+    etfs: [CIBR, HACK, BUG]
+    stocks: [PANW, FTNT, CRWD, ZS, NET, OKTA, S]
+  critical_minerals_copper_uranium:
+    etfs: [COPX, PICK, REMX, URA, URNM]
+    stocks: [FCX, BHP, RIO, UUUU, NEO.TO, SCCO, CCJ, MP, ALB]
+    monitoring: [RIO, BHP, FCX, UUUU, NEO.TO, MP]
+  robotics_physical_automation:
+    etfs: [BOTZ, ROBO]
+    stocks: [ROK, CGNX, 6324.T, 6268.T]
+    monitoring: [ROK, CGNX, 6324.T, 6268.T]
+    mode: core_only
+    notes: "CORE is ETF-first; machine vision and precision-motion component companies are monitoring-only until category leadership is clearer."
+  water_infrastructure:
+    etfs: [PHO, FIW]
+    stocks: [XYL, ECL, AWK, VEOEY]
+  spacex_space_frontier:
+    etfs: []
+    stocks: []
+    notes: "Reserved for SpaceX/SPCX only when an investable instrument is available; no public-company proxy may fill this CORE target."
+  space_opportunity:
+    etfs: []
+    stocks: [RKLB, IRDM, ASTS]
+    mode: opportunity_or_speculative_only
+    notes: "Public space names are opportunity/speculative ideas, never substitutes for the SpaceX/SPCX CORE target."
+  emerging_markets:
+    etfs: [EEM, VWO, FXI]
+    stocks: [TSM, INFY, BABA]
+    notes: "US-listed ADR/ETF only. No direct local listings (out of data pipeline and 13F/Form4)."
+  financials_banks:
+    etfs: [XLF, KBE, EUFN]
+    stocks: [JPM, GS, MS, BAC, WFC]
+    notes: "European banks via ADR (SAN, ING, DB) if broker allows."
+  broad_index:
+    etfs: [VOO, IVV, SPY, VT, ACWI]
+    stocks: []
+    mode: monitoring_only
+    notes: "Zero-target legacy/benchmark instruments. Retain price and news monitoring, but exclude them from Opportunity discovery and new-capital research."
+  cash_gold_reserve:
+    etfs: [SGOV, GLDM, BIL, IAU, GLD]
+    stocks: []
+    mode: core_only
+    notes: "Manual CORE reserve sleeve: short-duration Treasury exposure plus a bounded gold hedge."
+  ai_productivity_tier_c:
+    etfs: []
+    stocks: [RELX, TRI, SAP, TRV, NOW, SPGI]
+    monitoring: [NOW, SPGI]
+    mode: core_only
+    notes: "NYSE/Nasdaq AI productivity universe. NOW is watch-only. No OTC securities and no mechanical fill."
+  technology_users_outside_software:
+    etfs: []
+    stocks: []
+    monitoring: []
+    mode: core_only
+    notes: "Discovery-first traditional businesses with measurable AI/automation economics. Empty until evidence qualifies an issuer."
+  quantum_speculative:
+    etfs: []
+    stocks: [IONQ, RGTI, QBTS]
+    mode: speculative_only
+    notes: "NEVER in core target_allocations. Always tag [SPECULATIVE]."
+  industrial_software_monitoring:
+    etfs: []
+    stocks: [SNPS, CDNS]
+    mode: monitoring_only
+    notes: "EDA/chip-design infrastructure. Monitor prices and news; no separate CORE allocation."
+
+# Explicit disambiguation for tickers appearing in 2+ sector pools above
+# (Config.sectors_of / sector_of / resolve_sector). Only add an entry here
+# when there's real textual evidence for which sector should win — e.g. URA
+# is how `python -m app.main seed` already seeds it (known_holdings, §5), so
+# that's existing user-facing intent, not a guess. TSM and CCJ are genuinely
+# ambiguous with no such evidence either way — they're left OUT on purpose,
+# so sector_of() returns None and /bought must be given an explicit sector.
+preferred_sectors:
+  URA: energy_nuclear_grid_datacenters
